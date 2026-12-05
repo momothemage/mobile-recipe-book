@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-qjrs" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F6FAF1"/>
+      <stop offset="100%" stop-color="#D9E6CE"/>
+    </radialGradient>
+    <radialGradient id="plate-qjrs" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F5F0"/>
+      <stop offset="100%" stop-color="#D4D2C7"/>
+    </radialGradient>
+    <radialGradient id="sauce-qjrs" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#9A5C2A" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#7B4318" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5E2E0C" stop-opacity="0.04"/>
+    </radialGradient>
+    <filter id="sh-qjrs" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2D3D1C" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-qjrs)"/>
+  <!-- White porcelain plate -->
+  <g filter="url(#sh-qjrs)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-qjrs)" stroke="#CBD0C3" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCFDF9"/>
+  </g>
+  <!-- Glossy savory soy-oyster sauce sheen -->
+  <circle cx="400" cy="288" r="144" fill="url(#sauce-qjrs)"/>
+  <!-- Abundant crisp emerald green pepper strips (青椒丝) -->
+  <g fill="none" stroke="#39A344" stroke-width="10.5" stroke-linecap="round">
+    <path d="M286,256 Q336,230 388,252"/>
+    <path d="M396,214 Q448,200 496,232"/>
+    <path d="M278,302 Q330,282 382,306"/>
+    <path d="M416,262 Q468,244 516,274"/>
+    <path d="M308,348 Q360,332 414,352"/>
+    <path d="M410,322 Q462,306 508,334"/>
+    <path d="M342,278 Q394,258 444,282"/>
+    <path d="M348,370 Q400,356 452,374"/>
+  </g>
+  <g fill="none" stroke="#56BF5E" stroke-width="6.5" stroke-linecap="round">
+    <path d="M312,226 Q358,210 402,232"/>
+    <path d="M430,292 Q474,276 518,302"/>
+    <path d="M294,328 Q340,312 384,334"/>
+    <path d="M368,312 Q416,296 462,318"/>
+  </g>
+  <!-- Tender glossy browned shredded pork (肉丝) -->
+  <g fill="none" stroke="#9B532B" stroke-width="12" stroke-linecap="round">
+    <path d="M302,276 Q352,254 402,276"/>
+    <path d="M376,236 Q428,218 478,244"/>
+    <path d="M322,316 Q374,296 426,318"/>
+    <path d="M406,282 Q456,264 502,290"/>
+    <path d="M346,356 Q398,338 448,358"/>
+    <path d="M292,290 Q334,272 376,294"/>
+    <path d="M388,336 Q438,318 486,342"/>
+  </g>
+  <!-- Velvet sheen highlights on pork shreds -->
+  <g fill="none" stroke="#E2A476" stroke-width="3.2" stroke-linecap="round" opacity="0.65">
+    <path d="M316,272 Q352,258 390,272"/>
+    <path d="M388,234 Q426,222 466,240"/>
+    <path d="M336,312 Q374,300 414,314"/>
+    <path d="M418,280 Q456,268 490,286"/>
+    <path d="M360,352 Q398,340 436,354"/>
+  </g>
+  <!-- Ginger threads & golden garlic slices -->
+  <g fill="#FCE9B3" stroke="#CFA348" stroke-width="1.2">
+    <ellipse cx="366" cy="264" rx="9" ry="5.5" transform="rotate(-22 366 264)"/>
+    <ellipse cx="436" cy="306" rx="9" ry="5.5" transform="rotate(18 436 306)"/>
+    <ellipse cx="394" cy="336" rx="8.5" ry="5" transform="rotate(-12 394 336)"/>
+  </g>
+</svg>

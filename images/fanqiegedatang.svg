@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-fqgdt" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FEF5EC"/>
+      <stop offset="100%" stop-color="#F0D3BC"/>
+    </radialGradient>
+    <radialGradient id="bowl-fqgdt" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#9A5B3C"/>
+      <stop offset="80%" stop-color="#764026"/>
+      <stop offset="100%" stop-color="#522A16"/>
+    </radialGradient>
+    <radialGradient id="soup-fqgdt" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F56E38"/>
+      <stop offset="68%" stop-color="#D9451D"/>
+      <stop offset="100%" stop-color="#AE2E10"/>
+    </radialGradient>
+    <filter id="sh-fqgdt" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A1C0D" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-fqgdt)"/>
+  <!-- Warm earthen soup bowl -->
+  <g filter="url(#sh-fqgdt)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-fqgdt)" stroke="#B67658" stroke-width="6"/>
+    <circle cx="400" cy="285" r="175" fill="url(#soup-fqgdt)"/>
+  </g>
+  <!-- Silky golden egg-drop ribbons swirling through the tomato soup -->
+  <g fill="none" stroke="#FFE066" stroke-width="10" stroke-linecap="round" opacity="0.88">
+    <path d="M272,272 C304,234 362,238 394,264"/>
+    <path d="M406,246 C446,218 502,234 522,276"/>
+    <path d="M284,330 C328,364 388,366 436,338"/>
+    <path d="M428,312 C464,344 508,332 524,296"/>
+    <path d="M336,214 C374,192 430,196 466,220"/>
+  </g>
+  <g fill="none" stroke="#FFF6C4" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M284,268 C312,240 356,242 384,262"/>
+    <path d="M418,244 C450,224 494,238 512,270"/>
+    <path d="M298,332 C334,356 382,358 424,336"/>
+  </g>
+  <!-- Tender pearl-sized chewy flour dough drops (小面疙瘩) -->
+  <g fill="#FFF7DF" stroke="#E5CE9A" stroke-width="1.8">
+    <ellipse cx="332" cy="252" rx="14" ry="11" transform="rotate(-18 332 252)"/>
+    <ellipse cx="368" cy="242" rx="12" ry="9.5" transform="rotate(24 368 242)"/>
+    <ellipse cx="418" cy="252" rx="14" ry="11" transform="rotate(14 418 252)"/>
+    <ellipse cx="462" cy="264" rx="13" ry="10" transform="rotate(-22 462 264)"/>
+    <ellipse cx="308" cy="292" rx="14" ry="11" transform="rotate(28 308 292)"/>
+    <ellipse cx="352" cy="288" rx="13" ry="10.5" transform="rotate(-12 352 288)"/>
+    <ellipse cx="394" cy="284" rx="15" ry="11.5" transform="rotate(18 394 284)"/>
+    <ellipse cx="442" cy="296" rx="13.5" ry="10" transform="rotate(-26 442 296)"/>
+    <ellipse cx="484" cy="304" rx="12.5" ry="9.5" transform="rotate(16 484 304)"/>
+    <ellipse cx="334" cy="330" rx="13.5" ry="10.5" transform="rotate(-14 334 330)"/>
+    <ellipse cx="378" cy="322" rx="14" ry="10.5" transform="rotate(22 378 322)"/>
+    <ellipse cx="424" cy="336" rx="13" ry="10" transform="rotate(-20 424 336)"/>
+    <ellipse cx="464" cy="340" rx="12" ry="9.5" transform="rotate(12 464 340)"/>
+    <ellipse cx="364" cy="360" rx="12.5" ry="9.5" transform="rotate(-8 364 360)"/>
+    <ellipse cx="408" cy="366" rx="13" ry="10" transform="rotate(16 408 366)"/>
+    <ellipse cx="402" cy="222" rx="12" ry="9.5" transform="rotate(-16 402 222)"/>
+  </g>
+  <!-- Juicy red tomato chunks -->
+  <g fill="#E53322" stroke="#AD190F" stroke-width="1.8">
+    <path d="M342,262 C356,244 384,248 388,266 C376,278 352,276 342,262 Z"/>
+    <path d="M434,264 C448,246 476,252 478,270 C464,282 442,278 434,264 Z"/>
+    <path d="M312,312 C328,296 356,302 358,320 C344,332 320,328 312,312 Z"/>
+    <path d="M436,318 C452,302 480,308 482,326 C468,338 444,334 436,318 Z"/>
+  </g>
+  <!-- Tender chopped green vegetable leaves & scallion rings -->
+  <g fill="#42B04B" stroke="#23752B" stroke-width="1.4">
+    <path d="M376,262 C386,250 404,252 406,266 C394,274 380,272 376,262 Z"/>
+    <path d="M402,310 C414,298 432,302 432,316 C420,324 406,322 402,310 Z"/>
+    <path d="M344,344 C356,332 372,336 374,350 C362,358 348,354 344,344 Z"/>
+  </g>
+  <g fill="#5CD162">
+    <circle cx="386" cy="296" r="5.5"/>
+    <circle cx="428" cy="280" r="5"/>
+    <circle cx="362" cy="306" r="5"/>
+    <circle cx="446" cy="322" r="5"/>
+  </g>
+  <!-- Rising cozy steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.52">
+    <path d="M344,108 C330,82 358,62 344,36"/>
+    <path d="M402,94 C388,68 416,48 402,22"/>
+    <path d="M460,110 C446,84 474,64 460,38"/>
+  </g>
+</svg>

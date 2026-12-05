@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-srymc" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F3FBF4"/>
+      <stop offset="100%" stop-color="#D2E8D5"/>
+    </radialGradient>
+    <radialGradient id="plate-srymc" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#F4F7F3"/>
+      <stop offset="100%" stop-color="#CCD8CE"/>
+    </radialGradient>
+    <filter id="sh-srymc" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1D4724" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-srymc)"/>
+  <!-- Oval ceramic plate -->
+  <g filter="url(#sh-srymc)">
+    <ellipse cx="400" cy="285" rx="242" ry="184" fill="url(#plate-srymc)" stroke="#C2D4C4" stroke-width="5"/>
+    <ellipse cx="400" cy="285" rx="208" ry="152" fill="#F7FCF7"/>
+  </g>
+  <!-- Subtle glossy stir-fry broth sheen -->
+  <ellipse cx="400" cy="292" rx="166" ry="112" fill="#DDF2DC" opacity="0.55"/>
+  <!-- Long slender emerald Indian lettuce (油麦菜) leaves and stems -->
+  <g stroke="#246B2E" stroke-width="2">
+    <path d="M220,278 C275,232 395,222 548,254 C512,286 320,308 220,278 Z" fill="#3FA649"/>
+    <path d="M236,312 C310,270 436,262 568,298 C520,334 334,344 236,312 Z" fill="#4BB753"/>
+    <path d="M254,244 C326,204 442,200 544,234 C490,264 338,274 254,244 Z" fill="#52C059"/>
+    <path d="M248,342 C328,312 454,308 552,338 C496,374 332,374 248,342 Z" fill="#389A42"/>
+    <path d="M268,286 C348,252 464,254 540,282 C478,314 344,316 268,286 Z" fill="#64CE68"/>
+    <path d="M294,258 C362,226 462,228 522,256 C468,282 356,284 294,258 Z" fill="#70D772"/>
+  </g>
+  <!-- Crisp pale-green midribs running lengthwise -->
+  <g fill="none" stroke="#E4F9DE" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M244,274 Q388,248 532,262"/>
+    <path d="M258,312 Q402,288 544,304"/>
+    <path d="M276,244 Q404,224 522,238"/>
+    <path d="M272,340 Q402,326 530,342"/>
+    <path d="M292,288 Q408,274 516,286"/>
+  </g>
+  <!-- Oil sheen highlights -->
+  <g fill="none" stroke="#B7F0B2" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <path d="M332,252 Q404,242 472,254"/>
+    <path d="M348,320 Q416,314 482,322"/>
+  </g>
+  <!-- Golden sautéed minced garlic scattered generously -->
+  <g fill="#FCE69E" stroke="#CE9B36" stroke-width="1.4">
+    <circle cx="332" cy="272" r="6.5"/>
+    <circle cx="358" cy="256" r="6"/>
+    <circle cx="386" cy="284" r="7"/>
+    <circle cx="412" cy="264" r="6.5"/>
+    <circle cx="444" cy="278" r="6"/>
+    <circle cx="472" cy="296" r="6.5"/>
+    <circle cx="366" cy="308" r="6"/>
+    <circle cx="418" cy="312" r="7"/>
+    <circle cx="394" cy="330" r="5.5"/>
+    <circle cx="318" cy="300" r="5.5"/>
+    <circle cx="456" cy="254" r="5.5"/>
+    <circle cx="436" cy="332" r="5"/>
+  </g>
+  <!-- Crisp dried red chili rings -->
+  <g fill="#DC362E" stroke="#9B1D17" stroke-width="1.2">
+    <rect x="348" y="280" width="22" height="7" rx="3.5" transform="rotate(-20 359 283)"/>
+    <rect x="424" y="290" width="22" height="7" rx="3.5" transform="rotate(18 435 293)"/>
+    <rect x="382" y="246" width="20" height="6.5" rx="3.2" transform="rotate(12 392 249)"/>
+  </g>
+</svg>

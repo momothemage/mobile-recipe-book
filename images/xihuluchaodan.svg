@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-xhlcd" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FBFBF0"/>
+      <stop offset="100%" stop-color="#E5EAC8"/>
+    </radialGradient>
+    <radialGradient id="plate-xhlcd" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F7F7F0"/>
+      <stop offset="100%" stop-color="#D5D7C6"/>
+    </radialGradient>
+    <filter id="sh-xhlcd" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3C461B" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-xhlcd)"/>
+  <!-- Round white porcelain plate -->
+  <g filter="url(#sh-xhlcd)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-xhlcd)" stroke="#CFD4BD" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FDFDF8"/>
+  </g>
+  <!-- Light golden egg-oil sheen -->
+  <circle cx="400" cy="288" r="142" fill="#F8F0CA" opacity="0.6"/>
+  <!-- Crisp jade-rimmed zucchini half-moons -->
+  <g>
+    <g transform="translate(316, 240) rotate(-32)">
+      <path d="M-44,8 A44,44 0 0,1 44,8 Z" fill="#F2F8D9" stroke="#3F9E47" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(464, 238) rotate(28)">
+      <path d="M-44,8 A44,44 0 0,1 44,8 Z" fill="#F2F8D9" stroke="#399441" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(306, 326) rotate(-134)">
+      <path d="M-44,8 A44,44 0 0,1 44,8 Z" fill="#EFF6D2" stroke="#45A44D" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(486, 318) rotate(126)">
+      <path d="M-44,8 A44,44 0 0,1 44,8 Z" fill="#F2F8D9" stroke="#3C9944" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(396, 356) rotate(174)">
+      <path d="M-44,8 A44,44 0 0,1 44,8 Z" fill="#F4FADF" stroke="#44A34B" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(398, 224) rotate(-8)">
+      <path d="M-42,8 A42,42 0 0,1 42,8 Z" fill="#F4FADF" stroke="#46A64E" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <!-- Fluffy golden scrambled egg clouds interleaved with zucchini -->
+  <g fill="#FFD546" stroke="#E2A41E" stroke-width="2.2">
+    <path d="M336,246 C358,216 410,220 422,250 C412,280 352,282 336,246 Z"/>
+    <path d="M412,262 C436,232 490,238 500,270 C486,300 426,296 412,262 Z"/>
+    <path d="M294,284 C318,256 370,262 380,294 C366,322 308,320 294,284 Z"/>
+    <path d="M358,298 C382,270 436,274 446,308 C432,338 372,336 358,298 Z"/>
+    <path d="M422,316 C444,292 490,298 498,326 C484,352 434,348 422,316 Z"/>
+  </g>
+  <!-- Tender bright egg highlights -->
+  <g fill="#FFF0A8" opacity="0.72">
+    <ellipse cx="376" cy="242" rx="18" ry="8" transform="rotate(-10 376 242)"/>
+    <ellipse cx="456" cy="258" rx="18" ry="8" transform="rotate(12 456 258)"/>
+    <ellipse cx="336" cy="282" rx="16" ry="7" transform="rotate(-14 336 282)"/>
+    <ellipse cx="400" cy="298" rx="18" ry="8" transform="rotate(6 400 298)"/>
+  </g>
+  <!-- One more crisp zucchini slice resting on top -->
+  <g transform="translate(374, 274) rotate(16)">
+    <path d="M-38,7 A38,38 0 0,1 38,7 Z" fill="#F6FBE2" stroke="#45A64D" stroke-width="6.5" stroke-linejoin="round"/>
+  </g>
+  <!-- Chopped green scallions -->
+  <g fill="#2E8B36">
+    <circle cx="406" cy="276" r="5.5"/>
+    <circle cx="352" cy="296" r="5.5"/>
+    <circle cx="436" cy="292" r="5"/>
+    <circle cx="386" cy="322" r="5"/>
+    <circle cx="418" cy="244" r="4.5"/>
+  </g>
+</svg>

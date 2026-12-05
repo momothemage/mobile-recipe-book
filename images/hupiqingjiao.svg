@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-hpqj" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FBF5EB"/>
+      <stop offset="100%" stop-color="#E8D2B5"/>
+    </radialGradient>
+    <radialGradient id="plate-hpqj" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#F5F1E9"/>
+      <stop offset="100%" stop-color="#D4C7B5"/>
+    </radialGradient>
+    <radialGradient id="sauce-hpqj" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#7B3516" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#60260D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#4A1A06" stop-opacity="0.06"/>
+    </radialGradient>
+    <filter id="sh-hpqj" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3E220D" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-hpqj)"/>
+  <!-- Oval stoneware plate -->
+  <g filter="url(#sh-hpqj)">
+    <ellipse cx="400" cy="285" rx="240" ry="184" fill="url(#plate-hpqj)" stroke="#C9B9A4" stroke-width="5"/>
+    <ellipse cx="400" cy="285" rx="206" ry="152" fill="#FBF8F1"/>
+  </g>
+  <!-- Savory sweet-sour soy vinegar glaze pool -->
+  <ellipse cx="400" cy="292" rx="164" ry="114" fill="url(#sauce-hpqj)"/>
+  <!-- Whole blistered tiger-skin green peppers (虎皮青椒) arranged cleanly -->
+  <g stroke="#205C25" stroke-width="2.5" stroke-linejoin="round">
+    <!-- Pepper 1 (top) -->
+    <path d="M250,224 C308,200 442,202 528,228 C544,234 544,248 524,252 C436,262 308,256 248,242 C236,238 238,228 250,224 Z" fill="#3B9B42"/>
+    <!-- Pepper 2 -->
+    <path d="M236,266 C306,244 456,244 552,270 C568,276 566,292 546,296 C446,306 306,300 236,286 C222,282 224,270 236,266 Z" fill="#46A94C"/>
+    <!-- Pepper 3 -->
+    <path d="M244,312 C314,292 454,292 548,316 C562,322 560,336 540,340 C444,350 310,344 242,330 C228,326 232,316 244,312 Z" fill="#36933E"/>
+    <!-- Pepper 4 (bottom) -->
+    <path d="M270,352 C332,336 448,336 522,356 C534,362 532,374 514,378 C436,386 326,382 268,368 C256,364 258,356 270,352 Z" fill="#42A248"/>
+  </g>
+  <!-- Pepper stems on the left -->
+  <g fill="none" stroke="#2D6A2E" stroke-width="6" stroke-linecap="round">
+    <path d="M242,232 Q226,226 218,234"/>
+    <path d="M228,276 Q212,272 204,280"/>
+    <path d="M236,322 Q220,318 212,326"/>
+    <path d="M262,360 Q246,358 240,366"/>
+  </g>
+  <!-- Charred golden-brown tiger-skin blister patches -->
+  <g fill="#5C3214" opacity="0.72">
+    <ellipse cx="322" cy="232" rx="22" ry="9" transform="rotate(-6 322 232)"/>
+    <ellipse cx="438" cy="230" rx="26" ry="10" transform="rotate(5 438 230)"/>
+    <ellipse cx="368" cy="274" rx="28" ry="11" transform="rotate(-4 368 274)"/>
+    <ellipse cx="478" cy="278" rx="24" ry="9" transform="rotate(7 478 278)"/>
+    <ellipse cx="310" cy="322" rx="24" ry="10" transform="rotate(-5 310 322)"/>
+    <ellipse cx="426" cy="324" rx="28" ry="10" transform="rotate(4 426 324)"/>
+    <ellipse cx="384" cy="362" rx="26" ry="9" transform="rotate(-3 384 362)"/>
+  </g>
+  <!-- Glossy blister highlights -->
+  <g fill="#E4C89D" opacity="0.52">
+    <ellipse cx="320" cy="230" rx="12" ry="4" transform="rotate(-6 320 230)"/>
+    <ellipse cx="436" cy="228" rx="14" ry="4" transform="rotate(5 436 228)"/>
+    <ellipse cx="366" cy="272" rx="15" ry="4.5" transform="rotate(-4 366 272)"/>
+    <ellipse cx="424" cy="322" rx="15" ry="4" transform="rotate(4 424 322)"/>
+  </g>
+  <!-- Fermented black beans (豆豉) & golden minced garlic -->
+  <g fill="#2A1C16">
+    <ellipse cx="348" cy="260" rx="7" ry="4.5" transform="rotate(20 348 260)"/>
+    <ellipse cx="412" cy="294" rx="7" ry="4.5" transform="rotate(-18 412 294)"/>
+    <ellipse cx="464" cy="262" rx="6.5" ry="4.5" transform="rotate(14 464 262)"/>
+    <ellipse cx="386" cy="340" rx="7" ry="4.5" transform="rotate(-12 386 340)"/>
+    <ellipse cx="302" cy="296" rx="6.5" ry="4.5" transform="rotate(30 302 296)"/>
+  </g>
+  <g fill="#FCE6A0" stroke="#C89333" stroke-width="1.3">
+    <circle cx="382" cy="252" r="5.5"/>
+    <circle cx="446" cy="304" r="6"/>
+    <circle cx="342" cy="304" r="5.5"/>
+    <circle cx="404" cy="274" r="6"/>
+    <circle cx="366" cy="316" r="5"/>
+    <circle cx="484" cy="318" r="5"/>
+  </g>
+</svg>

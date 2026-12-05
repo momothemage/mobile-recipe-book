@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-cbnr" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FBF4EA"/>
+      <stop offset="100%" stop-color="#E7CEB2"/>
+    </radialGradient>
+    <radialGradient id="plate-cbnr" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#3C3936"/>
+      <stop offset="80%" stop-color="#292624"/>
+      <stop offset="100%" stop-color="#191716"/>
+    </radialGradient>
+    <radialGradient id="glaze-cbnr" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#6B2F14" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#4A1E0A" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#2E1104" stop-opacity="0.08"/>
+    </radialGradient>
+    <filter id="sh-cbnr" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2A180A" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-cbnr)"/>
+  <!-- Dark matte ceramic stoneware plate (great contrast for scallions & glossy beef) -->
+  <g filter="url(#sh-cbnr)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-cbnr)" stroke="#685A4E" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#2F2C29"/>
+  </g>
+  <circle cx="400" cy="288" r="146" fill="url(#glaze-cbnr)"/>
+  <!-- Diagonal-cut crisp green & white scallion stalks (大葱马蹄片) -->
+  <g stroke="#296B2B" stroke-width="1.8">
+    <path d="M276,258 L334,224 L348,242 L290,276 Z" fill="#F2F6DD"/>
+    <path d="M430,214 L492,238 L482,258 L420,234 Z" fill="#54B554"/>
+    <path d="M282,318 L342,344 L352,324 L292,298 Z" fill="#4BA84B"/>
+    <path d="M454,322 L512,286 L524,306 L466,342 Z" fill="#F2F6DD"/>
+    <path d="M358,360 L422,368 L426,348 L362,340 Z" fill="#5AC05A"/>
+    <path d="M342,208 L404,200 L408,220 L346,228 Z" fill="#ECF4D4"/>
+  </g>
+  <!-- Tender glossy seared beef slices (滑嫩牛肉片) -->
+  <g fill="#7A361C" stroke="#4D1E0C" stroke-width="2.2">
+    <path d="M300,262 C324,234 384,236 394,264 C384,292 324,294 300,262 Z"/>
+    <path d="M394,244 C422,218 482,226 488,256 C474,284 416,282 394,244 Z"/>
+    <path d="M308,308 C336,282 396,288 404,316 C390,346 332,342 308,308 Z"/>
+    <path d="M412,298 C440,272 500,280 506,310 C492,338 434,334 412,298 Z"/>
+    <path d="M356,336 C384,312 444,316 450,346 C436,374 378,370 356,336 Z"/>
+    <path d="M356,274 C384,248 442,252 448,282 C434,310 376,306 356,274 Z"/>
+  </g>
+  <!-- Glossy wok-hei specular sheen on beef slices -->
+  <g fill="none" stroke="#D9946A" stroke-width="3.5" stroke-linecap="round" opacity="0.62">
+    <path d="M320,256 Q348,246 376,258"/>
+    <path d="M412,242 Q442,234 470,248"/>
+    <path d="M326,304 Q356,296 386,308"/>
+    <path d="M430,296 Q460,288 488,300"/>
+    <path d="M372,272 Q402,262 430,274"/>
+  </g>
+  <!-- Top crisp green scallion & red pepper accent slices -->
+  <g stroke="#296B2B" stroke-width="1.6">
+    <path d="M342,240 L394,226 L400,242 L348,256 Z" fill="#68CC66"/>
+    <path d="M404,280 L458,266 L464,282 L410,296 Z" fill="#F4F8E0"/>
+    <path d="M352,320 L406,308 L410,324 L356,336 Z" fill="#5DC45C"/>
+  </g>
+  <g fill="#E53928">
+    <path d="M388,266 L412,256 L418,268 L394,278 Z"/>
+    <path d="M332,294 L356,284 L362,296 L338,306 Z"/>
+    <path d="M446,308 L470,298 L476,310 L452,320 Z"/>
+  </g>
+</svg>

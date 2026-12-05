@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-lbme" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F2F7F6"/>
+      <stop offset="100%" stop-color="#CEE0DD"/>
+    </radialGradient>
+    <radialGradient id="bowl-lbme" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#F2F6F5"/>
+      <stop offset="100%" stop-color="#C5D5D2"/>
+    </radialGradient>
+    <radialGradient id="vinegar-lbme" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#6B3219" stop-opacity="0.48"/>
+      <stop offset="75%" stop-color="#4A200E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#331507" stop-opacity="0.03"/>
+    </radialGradient>
+    <filter id="sh-lbme" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1D3A36" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-lbme)"/>
+  <!-- Celadon-rimmed cold dish bowl -->
+  <g filter="url(#sh-lbme)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-lbme)" stroke="#7EA49E" stroke-width="6"/>
+    <circle cx="400" cy="285" r="176" fill="#F8FBFA"/>
+  </g>
+  <!-- Aromatic cold vinegar dressing base -->
+  <circle cx="400" cy="288" r="144" fill="url(#vinegar-lbme)"/>
+  <!-- Crisp cucumber ribbons & pale purple onion strips -->
+  <g fill="#5EC265" stroke="#2D8035" stroke-width="2">
+    <path d="M286,254 L344,224 L356,246 L298,276 Z"/>
+    <path d="M448,224 L506,256 L494,278 L436,246 Z"/>
+    <path d="M294,326 L354,356 L364,334 L306,304 Z"/>
+    <path d="M442,354 L502,324 L490,302 L430,332 Z"/>
+  </g>
+  <g fill="none" stroke="#C88EC8" stroke-width="6" stroke-linecap="round" opacity="0.85">
+    <path d="M324,218 Q364,204 402,222"/>
+    <path d="M454,284 Q496,296 512,332"/>
+    <path d="M312,354 Q358,374 404,358"/>
+  </g>
+  <!-- Plump glossy ruffled black wood-ear mushrooms (黑木耳) -->
+  <g fill="#2F2928" stroke="#181414" stroke-width="2">
+    <path d="M310,248 C328,214 382,216 394,250 C400,276 356,296 322,282 C304,274 302,262 310,248 Z"/>
+    <path d="M398,236 C422,208 476,216 484,252 C488,280 444,296 410,280 C392,270 390,250 398,236 Z"/>
+    <path d="M288,298 C306,266 360,268 372,302 C378,330 336,348 302,334 C284,326 280,312 288,298 Z"/>
+    <path d="M420,294 C444,264 498,270 506,306 C510,334 468,352 434,336 C416,326 412,308 420,294 Z"/>
+    <path d="M352,326 C376,298 430,302 438,338 C442,366 398,382 366,368 C348,358 344,340 352,326 Z"/>
+    <path d="M356,268 C378,242 426,246 436,278 C440,304 398,320 368,306 C352,298 348,282 356,268 Z"/>
+  </g>
+  <!-- Glossy curved folds inside wood-ear mushrooms -->
+  <g fill="none" stroke="#6B6260" stroke-width="3.2" stroke-linecap="round" opacity="0.72">
+    <path d="M326,246 Q352,232 374,250"/>
+    <path d="M416,240 Q444,228 466,248"/>
+    <path d="M306,302 Q334,288 354,306"/>
+    <path d="M438,298 Q466,286 486,306"/>
+    <path d="M370,332 Q398,320 418,338"/>
+    <path d="M372,272 Q396,260 416,278"/>
+  </g>
+  <!-- Fresh minced garlic, bright millet chili rings, cilantro & sesame -->
+  <g fill="#FFF2C2" stroke="#D2AA52" stroke-width="1.2">
+    <circle cx="366" cy="272" r="5.5"/>
+    <circle cx="412" cy="264" r="5.5"/>
+    <circle cx="386" cy="306" r="6"/>
+    <circle cx="436" cy="316" r="5.5"/>
+    <circle cx="338" cy="302" r="5"/>
+  </g>
+  <g fill="#E53935">
+    <circle cx="394" cy="278" r="6.5"/>
+    <circle cx="348" cy="258" r="6"/>
+    <circle cx="448" cy="274" r="6"/>
+    <circle cx="398" cy="336" r="6"/>
+    <circle cx="332" cy="322" r="5.5"/>
+  </g>
+  <g fill="#2E9640">
+    <path d="M374,234 C382,222 398,224 400,236 C390,244 378,244 374,234 Z"/>
+    <path d="M454,312 C464,302 478,306 478,318 C468,324 456,322 454,312 Z"/>
+    <path d="M352,344 C362,334 376,338 376,350 C366,356 354,354 352,344 Z"/>
+  </g>
+  <g fill="#FFF6DC">
+    <ellipse cx="380" cy="262" rx="3.2" ry="1.8" transform="rotate(30 380 262)"/>
+    <ellipse cx="424" cy="284" rx="3.2" ry="1.8" transform="rotate(-24 424 284)"/>
+    <ellipse cx="358" cy="314" rx="3.2" ry="1.8" transform="rotate(15 358 314)"/>
+    <ellipse cx="416" cy="340" rx="3.2" ry="1.8" transform="rotate(-35 416 340)"/>
+    <ellipse cx="332" cy="280" rx="3.2" ry="1.8" transform="rotate(42 332 280)"/>
+    <ellipse cx="462" cy="296" rx="3.2" ry="1.8" transform="rotate(-12 462 296)"/>
+  </g>
+</svg>

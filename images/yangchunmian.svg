@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-ycm" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E6D8C2"/>
+    </radialGradient>
+    <radialGradient id="bowl-ycm" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#EFF3F7"/>
+      <stop offset="100%" stop-color="#C8D3DF"/>
+    </radialGradient>
+    <radialGradient id="broth-ycm" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#C88642"/>
+      <stop offset="68%" stop-color="#9A5C24"/>
+      <stop offset="100%" stop-color="#6E3D12"/>
+    </radialGradient>
+    <filter id="sh-ycm" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3B2612" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-ycm)"/>
+  <!-- Blue-and-white classic Chinese noodle bowl -->
+  <g filter="url(#sh-ycm)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-ycm)" stroke="#3D638E" stroke-width="7"/>
+    <circle cx="400" cy="285" r="188" fill="none" stroke="#85A4C7" stroke-width="2" stroke-dasharray="10 6"/>
+    <circle cx="400" cy="285" r="174" fill="url(#broth-ycm)"/>
+  </g>
+  <!-- Clear amber soy broth oil shimmer circles -->
+  <g fill="#F4C77B" opacity="0.45">
+    <circle cx="304" cy="218" r="9"/>
+    <circle cx="498" cy="230" r="8"/>
+    <circle cx="516" cy="322" r="10"/>
+    <circle cx="288" cy="336" r="8"/>
+    <circle cx="446" cy="398" r="7"/>
+  </g>
+  <!-- Neatly folded silky white thin noodles (阳春面龙须细面) -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#E3D2AE" stroke-width="10">
+      <path d="M276,278 C326,232 434,228 518,274"/>
+      <path d="M268,306 C332,264 442,260 526,304"/>
+      <path d="M282,334 C346,298 446,296 514,334"/>
+      <path d="M306,362 C366,334 442,332 494,360"/>
+      <path d="M298,250 C354,212 436,210 496,246"/>
+    </g>
+    <g stroke="#FFFDF5" stroke-width="6.8">
+      <path d="M280,276 C328,230 434,226 514,272"/>
+      <path d="M272,304 C334,262 442,258 522,302"/>
+      <path d="M286,332 C348,296 446,294 510,332"/>
+      <path d="M310,360 C368,332 440,330 490,358"/>
+      <path d="M302,248 C356,210 434,208 492,244"/>
+    </g>
+  </g>
+  <!-- Crisp emerald baby bok choy leaves on left side -->
+  <g>
+    <path d="M278,248 C294,212 344,212 356,246 C336,274 294,276 278,248 Z" fill="#3CA448" stroke="#236E2C" stroke-width="2"/>
+    <path d="M294,246 Q320,238 344,246" fill="none" stroke="#C8F2C6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M276,296 C296,266 344,270 352,302 C330,326 292,324 276,296 Z" fill="#49B454" stroke="#236E2C" stroke-width="2"/>
+    <path d="M292,296 Q318,292 340,298" fill="none" stroke="#C8F2C6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Perfectly poached/fried egg with golden runny yolk on right -->
+  <g transform="translate(454, 266)">
+    <path d="M-46,-8 C-48,-36 -10,-52 22,-42 C52,-32 62,4 42,32 C22,56 -26,52 -42,26 C-48,14 -46,2 -46,-8 Z" fill="#FFFDF7" stroke="#E2D3B5" stroke-width="2.5"/>
+    <circle cx="6" cy="2" r="24" fill="#FFB320" stroke="#E08A08" stroke-width="2"/>
+    <ellipse cx="-2" cy="-6" rx="9" ry="5" fill="#FFE082" opacity="0.82" transform="rotate(-24 -2 -6)"/>
+  </g>
+  <!-- Generous floating bright green scallion rings (灵魂葱花) -->
+  <g fill="#45B84B" stroke="#2A7D30" stroke-width="1.2">
+    <circle cx="384" cy="236" r="7"/>
+    <circle cx="364" cy="272" r="6.5"/>
+    <circle cx="394" cy="306" r="7"/>
+    <circle cx="352" cy="326" r="6.5"/>
+    <circle cx="424" cy="336" r="7"/>
+    <circle cx="478" cy="334" r="6"/>
+    <circle cx="378" cy="356" r="6"/>
+    <circle cx="412" cy="222" r="6"/>
+  </g>
+  <!-- Rising steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.54">
+    <path d="M346,108 C332,82 360,62 346,36"/>
+    <path d="M402,94 C388,68 416,48 402,22"/>
+    <path d="M458,110 C444,84 472,64 458,38"/>
+  </g>
+</svg>

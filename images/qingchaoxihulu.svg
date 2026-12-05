@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-qcxhl" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F6FBF2"/>
+      <stop offset="100%" stop-color="#D7E9CF"/>
+    </radialGradient>
+    <radialGradient id="plate-qcxhl" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F5F7F2"/>
+      <stop offset="100%" stop-color="#CFD8CB"/>
+    </radialGradient>
+    <filter id="sh-qcxhl" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#284A24" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-qcxhl)"/>
+  <!-- Round white ceramic plate -->
+  <g filter="url(#sh-qcxhl)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-qcxhl)" stroke="#C6D6C2" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FAFDF8"/>
+  </g>
+  <!-- Light translucent stir-fry glaze -->
+  <circle cx="400" cy="288" r="142" fill="#E8F4DC" opacity="0.6"/>
+  <!-- Half-moon crisp zucchini (西葫芦) slices with jade rind and creamy flesh -->
+  <g>
+    <!-- Slice 1 -->
+    <g transform="translate(324, 232) rotate(-26)">
+      <path d="M-46,8 A46,46 0 0,1 46,8 Z" fill="#F2F8D9" stroke="#3F9B47" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-26,4 A26,26 0 0,1 26,4" fill="none" stroke="#DCEBBD" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 2 -->
+    <g transform="translate(442, 224) rotate(22)">
+      <path d="M-46,8 A46,46 0 0,1 46,8 Z" fill="#F2F8D9" stroke="#378E40" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-26,4 A26,26 0 0,1 26,4" fill="none" stroke="#DCEBBD" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 3 -->
+    <g transform="translate(298, 304) rotate(-64)">
+      <path d="M-48,8 A48,48 0 0,1 48,8 Z" fill="#EFF6D2" stroke="#45A44D" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-28,4 A28,28 0 0,1 28,4" fill="none" stroke="#D5E8B3" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 4 -->
+    <g transform="translate(496, 296) rotate(58)">
+      <path d="M-46,8 A46,46 0 0,1 46,8 Z" fill="#F2F8D9" stroke="#3D9845" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-26,4 A26,26 0 0,1 26,4" fill="none" stroke="#DCEBBD" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 5 -->
+    <g transform="translate(362, 358) rotate(168)">
+      <path d="M-46,8 A46,46 0 0,1 46,8 Z" fill="#F3F9DC" stroke="#44A34B" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-26,4 A26,26 0 0,1 26,4" fill="none" stroke="#DCEBBD" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 6 -->
+    <g transform="translate(454, 348) rotate(138)">
+      <path d="M-46,8 A46,46 0 0,1 46,8 Z" fill="#EEF5D0" stroke="#368E3F" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-26,4 A26,26 0 0,1 26,4" fill="none" stroke="#D5E8B3" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 7 (center top) -->
+    <g transform="translate(390, 278) rotate(8)">
+      <path d="M-48,8 A48,48 0 0,1 48,8 Z" fill="#F7FCE4" stroke="#4BB053" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M-28,4 A28,28 0 0,1 28,4" fill="none" stroke="#D9EBB8" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+    <!-- Slice 8 (center lower) -->
+    <g transform="translate(410, 312) rotate(-156)">
+      <path d="M-44,8 A44,44 0 0,1 44,8 Z" fill="#F4FADF" stroke="#3F9C47" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-24,4 A24,24 0 0,1 24,4" fill="none" stroke="#D9EBB8" stroke-width="3" stroke-dasharray="4 4"/>
+    </g>
+  </g>
+  <!-- Fragrant golden garlic slices -->
+  <g fill="#FDEAB0" stroke="#D1A447" stroke-width="1.5">
+    <ellipse cx="352" cy="264" rx="11" ry="7" transform="rotate(-18 352 264)"/>
+    <ellipse cx="446" cy="276" rx="11" ry="7" transform="rotate(24 446 276)"/>
+    <ellipse cx="394" cy="336" rx="10" ry="6.5" transform="rotate(10 394 336)"/>
+    <ellipse cx="412" cy="240" rx="10" ry="6" transform="rotate(-30 412 240)"/>
+  </g>
+  <!-- Bright red millet chili rings -->
+  <g fill="#E53935" stroke="#B71C1C" stroke-width="1.2">
+    <circle cx="378" cy="296" r="6.5"/>
+    <circle cx="430" cy="258" r="6"/>
+    <circle cx="342" cy="322" r="6"/>
+    <circle cx="458" cy="316" r="5.5"/>
+  </g>
+  <g fill="#FFF3D1">
+    <circle cx="378" cy="296" r="2.2"/>
+    <circle cx="430" cy="258" r="2"/>
+    <circle cx="342" cy="322" r="2"/>
+    <circle cx="458" cy="316" r="1.8"/>
+  </g>
+  <!-- Scallion garnish -->
+  <g fill="#2E8B36">
+    <circle cx="398" cy="268" r="5"/>
+    <circle cx="422" cy="306" r="5"/>
+    <circle cx="364" cy="288" r="4.5"/>
+  </g>
+</svg>

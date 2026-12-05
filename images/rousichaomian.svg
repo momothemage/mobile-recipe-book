@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-rscm" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF5EB"/>
+      <stop offset="100%" stop-color="#ECD4B8"/>
+    </radialGradient>
+    <radialGradient id="plate-rscm" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#F5F2EC"/>
+      <stop offset="100%" stop-color="#D4C9BA"/>
+    </radialGradient>
+    <filter id="sh-rscm" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A2D14" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-rscm)"/>
+  <!-- Wide ceramic stir-fry noodle plate -->
+  <g filter="url(#sh-rscm)">
+    <ellipse cx="400" cy="285" rx="236" ry="188" fill="url(#plate-rscm)" stroke="#CBBBA8" stroke-width="5"/>
+    <ellipse cx="400" cy="285" rx="202" ry="156" fill="#FAF7F1"/>
+  </g>
+  <!-- Mound of glossy soy-glazed chow mein noodles (肉丝炒面) -->
+  <ellipse cx="400" cy="292" rx="164" ry="122" fill="#D59A4E" opacity="0.28"/>
+  <g fill="none" stroke-linecap="round">
+    <!-- Base darker soy-coated noodle strands -->
+    <g stroke="#B8762E" stroke-width="10">
+      <path d="M254,274 C312,216 442,208 538,266"/>
+      <path d="M248,308 C320,256 448,250 546,304"/>
+      <path d="M268,342 C340,298 456,294 532,338"/>
+      <path d="M298,370 C364,338 446,336 502,368"/>
+      <path d="M286,240 C354,196 446,194 514,234"/>
+      <path d="M270,292 C338,340 462,338 528,284"/>
+    </g>
+    <!-- Glossy golden-amber upper noodle strands -->
+    <g stroke="#DE9D48" stroke-width="7">
+      <path d="M258,272 C316,214 442,206 534,264"/>
+      <path d="M252,306 C322,254 448,248 542,302"/>
+      <path d="M272,340 C342,296 456,292 528,336"/>
+      <path d="M302,368 C366,336 444,334 498,366"/>
+      <path d="M290,238 C356,194 444,192 510,232"/>
+      <path d="M274,290 C340,338 460,336 524,282"/>
+    </g>
+    <!-- Highlight sheen -->
+    <g stroke="#F5C97E" stroke-width="2.5" opacity="0.72">
+      <path d="M312,238 Q396,214 484,242"/>
+      <path d="M298,288 Q398,262 496,288"/>
+      <path d="M316,332 Q402,312 486,332"/>
+    </g>
+  </g>
+  <!-- Crisp cabbage strips (包菜丝) -->
+  <g fill="none" stroke="#8AD06A" stroke-width="8.5" stroke-linecap="round">
+    <path d="M296,262 Q336,244 374,266"/>
+    <path d="M432,234 Q474,224 508,252"/>
+    <path d="M322,342 Q364,358 408,338"/>
+    <path d="M446,320 Q486,306 518,332"/>
+    <path d="M366,282 Q406,266 444,288"/>
+  </g>
+  <!-- Bright orange carrot julienne -->
+  <g fill="none" stroke="#F07122" stroke-width="7.5" stroke-linecap="round">
+    <path d="M324,232 Q364,218 402,240"/>
+    <path d="M446,272 Q484,260 518,284"/>
+    <path d="M286,314 Q326,300 364,322"/>
+    <path d="M388,324 Q428,310 464,332"/>
+  </g>
+  <!-- Tender savory shredded pork -->
+  <g fill="none" stroke="#7E3B1D" stroke-width="10.5" stroke-linecap="round">
+    <path d="M332,272 Q372,254 410,276"/>
+    <path d="M396,246 Q436,232 474,256"/>
+    <path d="M338,312 Q378,296 418,316"/>
+    <path d="M412,294 Q452,278 490,302"/>
+    <path d="M364,348 Q404,334 444,352"/>
+  </g>
+  <!-- Fresh chopped green scallions -->
+  <g fill="#2E8B36">
+    <circle cx="386" cy="264" r="5.5"/>
+    <circle cx="424" cy="284" r="5.5"/>
+    <circle cx="356" cy="300" r="5"/>
+    <circle cx="446" cy="316" r="5"/>
+    <circle cx="394" cy="336" r="5"/>
+  </g>
+</svg>

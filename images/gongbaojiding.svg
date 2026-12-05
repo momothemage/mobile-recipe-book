@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-gbjd" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF2E9"/>
+      <stop offset="100%" stop-color="#EBCAB0"/>
+    </radialGradient>
+    <radialGradient id="plate-gbjd" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F7F1E9"/>
+      <stop offset="100%" stop-color="#D7C8B8"/>
+    </radialGradient>
+    <radialGradient id="sauce-gbjd" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#B83B17" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#8F280D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6B1B07" stop-opacity="0.06"/>
+    </radialGradient>
+    <filter id="sh-gbjd" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A1A0B" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-gbjd)"/>
+  <!-- Round ceramic plate -->
+  <g filter="url(#sh-gbjd)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-gbjd)" stroke="#D4C2B0" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FDF9F3"/>
+  </g>
+  <!-- Glossy sweet-sour spicy Kung Pao sauce -->
+  <circle cx="400" cy="288" r="144" fill="url(#sauce-gbjd)"/>
+  <!-- Diced emerald cucumber cubes & orange carrot cubes -->
+  <g fill="#4FB852" stroke="#2D8030" stroke-width="1.6">
+    <rect x="304" y="246" width="24" height="24" rx="5" transform="rotate(14 316 258)"/>
+    <rect x="456" y="236" width="24" height="24" rx="5" transform="rotate(-18 468 248)"/>
+    <rect x="320" y="330" width="24" height="24" rx="5" transform="rotate(-12 332 342)"/>
+    <rect x="466" y="316" width="24" height="24" rx="5" transform="rotate(22 478 328)"/>
+    <rect x="394" y="218" width="22" height="22" rx="5" transform="rotate(8 405 229)"/>
+    <rect x="392" y="346" width="22" height="22" rx="5" transform="rotate(-24 403 357)"/>
+  </g>
+  <g fill="#F07322" stroke="#C25010" stroke-width="1.5">
+    <rect x="352" y="220" width="20" height="20" rx="5" transform="rotate(-16 362 230)"/>
+    <rect x="484" y="276" width="20" height="20" rx="5" transform="rotate(20 494 286)"/>
+    <rect x="296" y="294" width="20" height="20" rx="5" transform="rotate(12 306 304)"/>
+    <rect x="434" y="348" width="20" height="20" rx="5" transform="rotate(-14 444 358)"/>
+  </g>
+  <!-- Glossy amber diced chicken cubes (鸡丁) -->
+  <g fill="#B95424" stroke="#7E3110" stroke-width="2">
+    <rect x="334" y="250" width="34" height="30" rx="9" transform="rotate(-10 351 265)"/>
+    <rect x="404" y="244" width="34" height="30" rx="9" transform="rotate(14 421 259)"/>
+    <rect x="374" y="282" width="36" height="32" rx="10" transform="rotate(-6 392 298)"/>
+    <rect x="434" y="284" width="34" height="30" rx="9" transform="rotate(18 451 299)"/>
+    <rect x="326" y="294" width="34" height="30" rx="9" transform="rotate(12 343 309)"/>
+    <rect x="360" y="324" width="34" height="30" rx="9" transform="rotate(-14 377 339)"/>
+    <rect x="418" y="318" width="32" height="28" rx="9" transform="rotate(8 434 332)"/>
+  </g>
+  <!-- Glaze specular highlights on chicken -->
+  <g fill="#F6B280" opacity="0.58">
+    <ellipse cx="348" cy="258" rx="10" ry="4" transform="rotate(-10 348 258)"/>
+    <ellipse cx="418" cy="252" rx="10" ry="4" transform="rotate(14 418 252)"/>
+    <ellipse cx="388" cy="292" rx="11" ry="4.5" transform="rotate(-6 388 292)"/>
+    <ellipse cx="448" cy="292" rx="10" ry="4" transform="rotate(18 448 292)"/>
+    <ellipse cx="372" cy="332" rx="10" ry="4" transform="rotate(-14 372 332)"/>
+  </g>
+  <!-- Crisp golden roasted peanuts (花生米) -->
+  <g fill="#E7B365" stroke="#AE772C" stroke-width="1.6">
+    <ellipse cx="376" cy="252" rx="11" ry="7.5" transform="rotate(24 376 252)"/>
+    <ellipse cx="456" cy="272" rx="11" ry="7.5" transform="rotate(-18 456 272)"/>
+    <ellipse cx="352" cy="316" rx="11" ry="7.5" transform="rotate(-26 352 316)"/>
+    <ellipse cx="416" cy="306" rx="11" ry="7.5" transform="rotate(16 416 306)"/>
+    <ellipse cx="398" cy="338" rx="10.5" ry="7" transform="rotate(-10 398 338)"/>
+    <ellipse cx="318" cy="278" rx="10.5" ry="7" transform="rotate(30 318 278)"/>
+    <ellipse cx="436" cy="236" rx="10.5" ry="7" transform="rotate(-15 436 236)"/>
+  </g>
+  <!-- White scallion segments (大葱段) -->
+  <g fill="#F4F5DD" stroke="#9EB064" stroke-width="1.6">
+    <rect x="384" y="264" width="22" height="12" rx="5" transform="rotate(-24 395 270)"/>
+    <rect x="332" y="280" width="20" height="11" rx="5" transform="rotate(28 342 285)"/>
+    <rect x="444" y="324" width="22" height="11" rx="5" transform="rotate(-16 455 329)"/>
+  </g>
+  <!-- Blistered dark-crimson dried chili segments -->
+  <g fill="#A81E16" stroke="#6E0F0A" stroke-width="1.5">
+    <rect x="314" y="232" width="32" height="10" rx="5" transform="rotate(-22 330 237)"/>
+    <rect x="424" y="266" width="32" height="10" rx="5" transform="rotate(26 440 271)"/>
+    <rect x="358" y="346" width="30" height="9.5" rx="4.8" transform="rotate(12 373 350)"/>
+    <rect x="454" y="294" width="28" height="9.5" rx="4.8" transform="rotate(-20 468 298)"/>
+  </g>
+</svg>

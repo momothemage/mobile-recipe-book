@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-jcdf" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF5EC"/>
+      <stop offset="100%" stop-color="#EED4BA"/>
+    </radialGradient>
+    <radialGradient id="plate-jcdf" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#D8CBB9"/>
+    </radialGradient>
+    <radialGradient id="sauce-jcdf" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#C84A1E" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#A13312" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7B2208" stop-opacity="0.06"/>
+    </radialGradient>
+    <filter id="sh-jcdf" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A210E" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-jcdf)"/>
+  <!-- Round ceramic dish -->
+  <g filter="url(#sh-jcdf)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-jcdf)" stroke="#D4C4B2" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCF9F2"/>
+  </g>
+  <!-- Savory reddish-brown braised sauce -->
+  <circle cx="400" cy="288" r="146" fill="url(#sauce-jcdf)"/>
+  <!-- Crisp green pepper diamonds, wood-ear & carrot slices tucked around -->
+  <g fill="#42A748" stroke="#246B2A" stroke-width="1.8">
+    <path d="M294,242 L338,224 L350,252 L306,270 Z"/>
+    <path d="M460,224 L504,246 L488,274 L444,252 Z"/>
+    <path d="M292,326 L336,348 L348,320 L304,298 Z"/>
+    <path d="M454,344 L500,322 L486,294 L440,316 Z"/>
+  </g>
+  <g fill="#2E2725" stroke="#181312" stroke-width="1.6">
+    <path d="M366,208 C382,194 416,198 422,220 C414,238 380,238 366,224 Z"/>
+    <path d="M492,276 C512,268 524,298 506,314 C488,318 478,296 492,276 Z"/>
+    <path d="M366,356 C384,342 420,348 424,368 C412,384 378,382 366,368 Z"/>
+    <path d="M276,276 C294,264 314,284 304,306 C286,314 270,298 276,276 Z"/>
+  </g>
+  <g fill="#F07424" stroke="#BC4E10" stroke-width="1.4">
+    <ellipse cx="332" cy="286" rx="14" ry="10" transform="rotate(-18 332 286)"/>
+    <ellipse cx="462" cy="282" rx="14" ry="10" transform="rotate(24 462 282)"/>
+    <ellipse cx="394" cy="346" rx="13" ry="9" transform="rotate(-10 394 346)"/>
+  </g>
+  <!-- Golden pan-seared triangular tofu slices (外酥里嫩煎豆腐三角块) -->
+  <g stroke="#B87624" stroke-width="3" stroke-linejoin="round">
+    <polygon points="318,274 388,228 394,284" fill="#F2BE5A"/>
+    <polygon points="410,232 480,276 408,288" fill="#EAA944"/>
+    <polygon points="312,318 386,294 374,354" fill="#EFA942"/>
+    <polygon points="406,298 486,314 422,356" fill="#F4C260"/>
+    <polygon points="356,268 438,266 398,328" fill="#F7CC6D"/>
+  </g>
+  <!-- Creamy tender inner sheen + golden crust highlights -->
+  <g fill="#FFF2CA" opacity="0.65">
+    <polygon points="338,270 380,244 384,274"/>
+    <polygon points="418,248 460,272 418,278"/>
+    <polygon points="374,278 422,276 398,312"/>
+  </g>
+  <!-- Fresh chopped scallions -->
+  <g fill="#3FA649">
+    <circle cx="394" cy="284" r="6"/>
+    <circle cx="372" cy="306" r="5.5"/>
+    <circle cx="422" cy="296" r="5.5"/>
+    <circle cx="404" cy="258" r="5"/>
+  </g>
+</svg>

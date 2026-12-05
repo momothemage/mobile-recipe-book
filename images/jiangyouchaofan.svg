@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-jycf" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FBF3E8"/>
+      <stop offset="100%" stop-color="#E7CEB2"/>
+    </radialGradient>
+    <radialGradient id="bowl-jycf" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#F4F1EB"/>
+      <stop offset="100%" stop-color="#D2C7B7"/>
+    </radialGradient>
+    <radialGradient id="rice-jycf" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#C88042"/>
+      <stop offset="68%" stop-color="#9E5A24"/>
+      <stop offset="100%" stop-color="#763F14"/>
+    </radialGradient>
+    <filter id="sh-jycf" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A2810" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-jycf)"/>
+  <!-- Classic warm stoneware rice bowl -->
+  <g filter="url(#sh-jycf)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-jycf)" stroke="#9C6B44" stroke-width="7"/>
+    <circle cx="400" cy="285" r="186" fill="none" stroke="#C9A282" stroke-width="2" stroke-dasharray="10 6"/>
+    <circle cx="400" cy="285" r="172" fill="url(#rice-jycf)"/>
+  </g>
+  <!-- Distinct glistening caramel-brown soy-coated rice grains -->
+  <g fill="#E5AE72" opacity="0.72">
+    <ellipse cx="304" cy="212" rx="7.5" ry="3.8" transform="rotate(28 304 212)"/>
+    <ellipse cx="352" cy="186" rx="7.5" ry="3.8" transform="rotate(-22 352 186)"/>
+    <ellipse cx="446" cy="192" rx="7.5" ry="3.8" transform="rotate(36 446 192)"/>
+    <ellipse cx="496" cy="238" rx="7.5" ry="3.8" transform="rotate(-16 496 238)"/>
+    <ellipse cx="282" cy="316" rx="7.5" ry="3.8" transform="rotate(18 282 316)"/>
+    <ellipse cx="494" cy="340" rx="7.5" ry="3.8" transform="rotate(-30 494 340)"/>
+    <ellipse cx="412" cy="396" rx="7.5" ry="3.8" transform="rotate(24 412 396)"/>
+    <ellipse cx="340" cy="382" rx="7.5" ry="3.8" transform="rotate(-18 340 382)"/>
+    <ellipse cx="394" cy="256" rx="7" ry="3.5" transform="rotate(12 394 256)"/>
+    <ellipse cx="436" cy="318" rx="7" ry="3.5" transform="rotate(-28 436 318)"/>
+    <ellipse cx="354" cy="308" rx="7" ry="3.5" transform="rotate(35 354 308)"/>
+    <ellipse cx="316" cy="264" rx="7" ry="3.5" transform="rotate(-26 316 264)"/>
+    <ellipse cx="468" cy="286" rx="7" ry="3.5" transform="rotate(18 468 286)"/>
+    <ellipse cx="378" cy="356" rx="7" ry="3.5" transform="rotate(-14 378 356)"/>
+  </g>
+  <g fill="#6B3710" opacity="0.55">
+    <ellipse cx="332" cy="232" rx="7" ry="3.5" transform="rotate(-20 332 232)"/>
+    <ellipse cx="426" cy="216" rx="7" ry="3.5" transform="rotate(22 426 216)"/>
+    <ellipse cx="462" cy="316" rx="7" ry="3.5" transform="rotate(-18 462 316)"/>
+    <ellipse cx="314" cy="342" rx="7" ry="3.5" transform="rotate(30 314 342)"/>
+    <ellipse cx="408" cy="286" rx="7" ry="3.5" transform="rotate(-10 408 286)"/>
+  </g>
+  <!-- Tender golden scrambled egg ribbons contrasting against dark soy rice -->
+  <g fill="#FFD449" stroke="#D9981B" stroke-width="2">
+    <path d="M312,240 C328,216 368,218 378,242 C368,266 324,268 312,240 Z"/>
+    <path d="M430,230 C448,210 486,218 492,242 C478,264 438,260 430,230 Z"/>
+    <path d="M294,296 C312,276 350,282 358,308 C344,328 304,324 294,296 Z"/>
+    <path d="M444,314 C462,294 498,302 504,326 C490,348 450,344 444,314 Z"/>
+    <path d="M368,338 C388,318 428,324 434,350 C420,372 378,368 368,338 Z"/>
+    <path d="M378,266 C396,248 432,254 438,278 C424,298 386,294 378,266 Z"/>
+  </g>
+  <!-- Crisp golden fried scallion bits & abundant fresh green scallions -->
+  <g fill="#42B548" stroke="#227527" stroke-width="1.2">
+    <circle cx="404" cy="280" r="6.5"/>
+    <circle cx="378" cy="252" r="6"/>
+    <circle cx="424" cy="312" r="6.5"/>
+    <circle cx="350" cy="276" r="6"/>
+    <circle cx="460" cy="274" r="6"/>
+    <circle cx="358" cy="336" r="6"/>
+    <circle cx="408" cy="228" r="5.5"/>
+    <circle cx="448" cy="348" r="5.5"/>
+    <circle cx="318" cy="274" r="5.5"/>
+    <circle cx="394" cy="316" r="6"/>
+  </g>
+</svg>

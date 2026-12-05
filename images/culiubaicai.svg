@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-clbc" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF8EE"/>
+      <stop offset="100%" stop-color="#ECDCBE"/>
+    </radialGradient>
+    <radialGradient id="plate-clbc" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#D5CCBC"/>
+    </radialGradient>
+    <radialGradient id="sauce-clbc" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#C97F2E" stop-opacity="0.58"/>
+      <stop offset="72%" stop-color="#A6601C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#874810" stop-opacity="0.05"/>
+    </radialGradient>
+    <filter id="sh-clbc" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3214" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-clbc)"/>
+  <!-- Round ceramic plate -->
+  <g filter="url(#sh-clbc)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-clbc)" stroke="#D4C7B2" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCFBF6"/>
+  </g>
+  <!-- Glossy amber vinegar-soy glaze -->
+  <circle cx="400" cy="288" r="144" fill="url(#sauce-clbc)"/>
+  <!-- Tender pale-yellow ruffled cabbage leaves (underneath) -->
+  <g fill="#E5E49A" stroke="#9EA656" stroke-width="2">
+    <path d="M276,264 C296,214 374,202 414,242 C384,284 314,296 276,264 Z"/>
+    <path d="M402,216 C456,196 518,236 516,284 C470,296 416,266 402,216 Z"/>
+    <path d="M286,322 C314,376 392,386 436,348 C398,312 326,302 286,322 Z"/>
+    <path d="M412,344 C458,378 522,346 520,294 C474,286 426,312 412,344 Z"/>
+  </g>
+  <!-- Crisp ivory diagonal-sliced Napa cabbage stalks (白菜帮) glazed in amber -->
+  <g fill="#FFF9E8" stroke="#D3B986" stroke-width="2.2">
+    <path d="M294,250 L376,226 C386,238 386,256 374,268 L294,288 C284,276 284,260 294,250 Z"/>
+    <path d="M402,238 L484,254 C488,270 480,286 464,292 L386,276 C384,260 390,246 402,238 Z"/>
+    <path d="M312,306 L396,292 C406,306 404,324 390,334 L308,346 C298,334 300,318 312,306 Z"/>
+    <path d="M412,302 L496,296 C502,312 496,330 482,338 L402,344 C396,328 400,312 412,302 Z"/>
+    <path d="M348,268 L434,264 C442,278 440,296 426,306 L342,308 C334,294 336,278 348,268 Z"/>
+    <path d="M352,336 L438,326 C446,340 442,356 428,366 L346,372 C338,360 340,346 352,336 Z"/>
+  </g>
+  <!-- Glossy glaze reflections on cabbage stalks -->
+  <g fill="none" stroke="#EAB866" stroke-width="3.5" stroke-linecap="round" opacity="0.65">
+    <path d="M312,260 L364,244"/>
+    <path d="M412,256 L468,268"/>
+    <path d="M360,282 L420,280"/>
+    <path d="M324,322 L382,312"/>
+    <path d="M422,318 L478,314"/>
+  </g>
+  <!-- Scorched crimson dried chili segments (灵魂干辣椒段) -->
+  <g fill="#B9251A" stroke="#7A130C" stroke-width="1.5">
+    <rect x="336" y="246" width="32" height="10" rx="5" transform="rotate(-18 352 251)"/>
+    <rect x="434" y="274" width="32" height="10" rx="5" transform="rotate(24 450 279)"/>
+    <rect x="366" y="316" width="30" height="9.5" rx="4.8" transform="rotate(-12 381 320)"/>
+    <rect x="406" y="232" width="28" height="9" rx="4.5" transform="rotate(14 420 236)"/>
+  </g>
+  <!-- Sichuan peppercorns, garlic slices, and scallion rings -->
+  <g fill="#4F2614">
+    <circle cx="384" cy="270" r="4"/>
+    <circle cx="424" cy="306" r="4"/>
+    <circle cx="344" cy="296" r="3.8"/>
+  </g>
+  <g fill="#FCE9B2" stroke="#CBA046" stroke-width="1.2">
+    <ellipse cx="402" cy="292" rx="9" ry="5.5" transform="rotate(-24 402 292)"/>
+    <ellipse cx="360" cy="348" rx="9" ry="5.5" transform="rotate(18 360 348)"/>
+  </g>
+  <g fill="#45A948">
+    <circle cx="394" cy="254" r="5"/>
+    <circle cx="448" cy="322" r="5"/>
+    <circle cx="332" cy="324" r="4.5"/>
+  </g>
+</svg>
