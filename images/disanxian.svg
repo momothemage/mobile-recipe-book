@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-dsx" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF4E9"/>
+      <stop offset="100%" stop-color="#ECD4BA"/>
+    </radialGradient>
+    <radialGradient id="plate-dsx" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F2EB"/>
+      <stop offset="100%" stop-color="#D7CCBC"/>
+    </radialGradient>
+    <radialGradient id="glaze-dsx" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#9A5328"/>
+      <stop offset="100%" stop-color="#6B3314"/>
+    </radialGradient>
+    <filter id="sh-dsx" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A2610" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-dsx)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-dsx)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-dsx)" stroke="#D4C7B4" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FBF6EE"/>
+    <!-- Rich soy-garlic sauce pool underneath -->
+    <ellipse cx="400" cy="292" rx="146" ry="122" fill="url(#glaze-dsx)" opacity="0.88"/>
+  </g>
+  <!-- Golden crispy potato chunks -->
+  <g fill="#E5A83A" stroke="#A66A17" stroke-width="2">
+    <path d="M294,254 L344,234 L366,268 L322,294 Z"/>
+    <path d="M432,222 L484,238 L472,276 L422,262 Z"/>
+    <path d="M352,326 L406,312 L422,354 L368,368 Z"/>
+    <path d="M454,302 L506,294 L512,336 L462,346 Z"/>
+    <path d="M372,216 L418,206 L432,242 L386,252 Z"/>
+  </g>
+  <!-- Glazed tender eggplant chunks (deep purple skin + caramel interior) -->
+  <g>
+    <g transform="translate(390, 278) rotate(-12)">
+      <path d="M-38,-14 C-16,-30 22,-26 40,-6 C34,20 -12,28 -38,14 Z" fill="#C98A4B" stroke="#7A441A" stroke-width="2"/>
+      <path d="M-38,-14 C-16,-30 22,-26 40,-6 C18,-14 -16,-14 -38,-14 Z" fill="#5A285E"/>
+    </g>
+    <g transform="translate(314, 326) rotate(18)">
+      <path d="M-34,-12 C-14,-28 20,-24 36,-4 C30,18 -10,24 -34,12 Z" fill="#C28142" stroke="#7A441A" stroke-width="2"/>
+      <path d="M-34,-12 C-14,-28 20,-24 36,-4 C16,-12 -14,-12 -34,-12 Z" fill="#532258"/>
+    </g>
+    <g transform="translate(454, 270) rotate(28)">
+      <path d="M-34,-12 C-14,-26 20,-22 36,-4 C30,18 -10,24 -34,12 Z" fill="#CC8D4E" stroke="#7A441A" stroke-width="2"/>
+      <path d="M-34,-12 C-14,-26 20,-22 36,-4 C16,-12 -14,-12 -34,-12 Z" fill="#5A285E"/>
+    </g>
+    <g transform="translate(342, 224) rotate(-26)">
+      <path d="M-32,-10 C-12,-24 18,-20 34,-4 C28,16 -8,22 -32,10 Z" fill="#C48344" stroke="#7A441A" stroke-width="2"/>
+      <path d="M-32,-10 C-12,-24 18,-20 34,-4 C14,-10 -12,-10 -32,-10 Z" fill="#522156"/>
+    </g>
+    <g transform="translate(432, 344) rotate(-8)">
+      <path d="M-34,-12 C-14,-26 20,-22 36,-4 C30,18 -10,24 -34,12 Z" fill="#BF7F40" stroke="#7A441A" stroke-width="2"/>
+      <path d="M-34,-12 C-14,-26 20,-22 36,-4 C16,-12 -14,-12 -34,-12 Z" fill="#5A285E"/>
+    </g>
+  </g>
+  <!-- Vibrant emerald green bell pepper triangles -->
+  <g fill="#3BA643" stroke="#226B28" stroke-width="2">
+    <path d="M332,276 L372,258 L364,302 Z"/>
+    <path d="M412,248 L452,238 L442,278 Z"/>
+    <path d="M398,300 L444,292 L430,334 Z"/>
+    <path d="M278,286 L318,274 L310,316 Z"/>
+    <path d="M476,262 L516,254 L502,294 Z"/>
+  </g>
+  <!-- Glossy glaze highlights & minced garlic -->
+  <g fill="none" stroke="#FFE8B6" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <path d="M308,256 L338,244"/>
+    <path d="M374,274 Q396,266 414,274"/>
+    <path d="M446,238 L470,246"/>
+    <path d="M366,336 L396,328"/>
+  </g>
+  <g fill="#FFF2C8">
+    <circle cx="384" cy="252" r="4"/>
+    <circle cx="426" cy="288" r="4.5"/>
+    <circle cx="352" cy="306" r="4"/>
+    <circle cx="458" cy="316" r="4"/>
+    <circle cx="394" cy="320" r="3.5"/>
+  </g>
+</svg>

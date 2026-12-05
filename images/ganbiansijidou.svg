@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-gbsjd" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF7EE"/>
+      <stop offset="100%" stop-color="#E5DAC0"/>
+    </radialGradient>
+    <radialGradient id="plate-gbsjd" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#D4CEC0"/>
+    </radialGradient>
+    <filter id="sh-gbsjd" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3F3216" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-gbsjd)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-gbsjd)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-gbsjd)" stroke="#CFC7B5" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCF9F2"/>
+  </g>
+  <!-- Blistered dry-fried green bean segments -->
+  <g stroke-linecap="round">
+    <!-- Base dark green beans -->
+    <g fill="none" stroke="#2D7832" stroke-width="15">
+      <path d="M276,276 Q336,246 410,264"/>
+      <path d="M396,248 Q458,224 516,256"/>
+      <path d="M286,322 Q358,296 436,316"/>
+      <path d="M376,348 Q448,328 508,346"/>
+      <path d="M310,234 Q382,208 456,226"/>
+      <path d="M298,298 Q366,326 446,294"/>
+      <path d="M402,292 Q464,274 522,300"/>
+    </g>
+    <!-- Upper crisp vibrant green beans -->
+    <g fill="none" stroke="#459E44" stroke-width="12">
+      <path d="M280,274 Q338,244 408,262"/>
+      <path d="M398,246 Q458,222 514,254"/>
+      <path d="M288,320 Q360,294 434,314"/>
+      <path d="M378,346 Q448,326 506,344"/>
+      <path d="M312,232 Q382,206 454,224"/>
+      <path d="M300,296 Q366,324 444,292"/>
+      <path d="M404,290 Q464,272 520,298"/>
+      <path d="M326,266 Q394,244 468,274"/>
+      <path d="M332,334 Q404,358 476,324"/>
+    </g>
+    <!-- Tiger-skin blistered seared marks -->
+    <g fill="none" stroke="#B6772C" stroke-width="4.5" opacity="0.72">
+      <path d="M318,262 Q342,254 364,258"/>
+      <path d="M436,238 Q460,234 482,244"/>
+      <path d="M352,312 Q382,306 406,312"/>
+      <path d="M428,284 Q456,278 480,286"/>
+      <path d="M372,220 Q402,216 424,222"/>
+      <path d="M388,342 Q418,338 446,340"/>
+    </g>
+  </g>
+  <!-- Crispy red dried chili sections -->
+  <g fill="#D32626" stroke="#8C1313" stroke-width="1.6">
+    <rect x="348" y="256" width="34" height="12" rx="6" transform="rotate(-20 365 262)"/>
+    <rect x="434" y="264" width="32" height="12" rx="6" transform="rotate(22 450 270)"/>
+    <rect x="318" y="304" width="30" height="11" rx="5.5" transform="rotate(16 333 309)"/>
+    <rect x="412" y="318" width="32" height="12" rx="6" transform="rotate(-18 428 324)"/>
+    <rect x="394" y="220" width="28" height="11" rx="5.5" transform="rotate(8 408 225)"/>
+  </g>
+  <!-- Golden toasted minced garlic & Sichuan peppercorns -->
+  <g fill="#FDE7A6" stroke="#C99A3B" stroke-width="1.2">
+    <circle cx="384" cy="282" r="5"/>
+    <circle cx="404" cy="272" r="4.5"/>
+    <circle cx="364" cy="306" r="5"/>
+    <circle cx="446" cy="296" r="4.5"/>
+    <circle cx="394" cy="336" r="4.5"/>
+    <circle cx="332" cy="252" r="4"/>
+    <circle cx="468" cy="254" r="4"/>
+  </g>
+  <g fill="#562518">
+    <circle cx="418" cy="256" r="3.5"/>
+    <circle cx="376" cy="298" r="3.5"/>
+    <circle cx="458" cy="316" r="3.5"/>
+    <circle cx="348" cy="284" r="3.5"/>
+  </g>
+</svg>

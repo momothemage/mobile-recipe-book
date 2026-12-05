@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-jccd" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7FAF0"/>
+      <stop offset="100%" stop-color="#DFEACC"/>
+    </radialGradient>
+    <radialGradient id="plate-jccd" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F5F7F0"/>
+      <stop offset="100%" stop-color="#D1DAC9"/>
+    </radialGradient>
+    <filter id="sh-jccd" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#314B1A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-jccd)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-jccd)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-jccd)" stroke="#C9D5BE" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FAFDF6"/>
+  </g>
+  <!-- Tender golden scrambled egg base -->
+  <g fill="#FFD54F" stroke="#E2A11E" stroke-width="2.2">
+    <path d="M274,274 C296,226 368,218 394,256 C380,304 304,312 274,274 Z"/>
+    <path d="M398,236 C428,200 502,212 520,256 C502,298 424,294 398,236 Z"/>
+    <path d="M294,328 C324,288 392,294 412,336 C388,376 314,372 294,328 Z"/>
+    <path d="M408,320 C440,284 508,292 522,334 C498,374 426,368 408,320 Z"/>
+    <path d="M336,274 C368,236 444,238 464,282 C442,328 362,328 336,274 Z"/>
+  </g>
+  <!-- Egg highlights -->
+  <g fill="#FFF2B2" opacity="0.72">
+    <ellipse cx="332" cy="258" rx="22" ry="12" transform="rotate(-12 332 258)"/>
+    <ellipse cx="458" cy="244" rx="22" ry="12" transform="rotate(14 458 244)"/>
+    <ellipse cx="398" cy="282" rx="24" ry="12" transform="rotate(-6 398 282)"/>
+  </g>
+  <!-- Vibrant emerald Chinese chive segments woven generously through the eggs -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#298234" stroke-width="9">
+      <path d="M292,258 Q332,246 370,262"/>
+      <path d="M412,232 Q454,222 492,244"/>
+      <path d="M312,318 Q356,304 396,320"/>
+      <path d="M424,316 Q466,304 504,324"/>
+      <path d="M352,278 Q396,264 438,282"/>
+      <path d="M342,226 Q384,218 424,234"/>
+      <path d="M362,348 Q404,338 446,354"/>
+    </g>
+    <g stroke="#45B64C" stroke-width="6.5">
+      <path d="M296,256 Q334,244 368,260"/>
+      <path d="M414,230 Q454,220 490,242"/>
+      <path d="M314,316 Q356,302 394,318"/>
+      <path d="M426,314 Q466,302 502,322"/>
+      <path d="M354,276 Q396,262 436,280"/>
+      <path d="M344,224 Q384,216 422,232"/>
+      <path d="M364,346 Q404,336 444,352"/>
+      <!-- Cross-angled chive segments -->
+      <path d="M326,284 Q358,298 386,284"/>
+      <path d="M432,268 Q464,282 496,268"/>
+      <path d="M378,312 Q410,328 438,310"/>
+      <path d="M286,294 Q316,308 344,294"/>
+    </g>
+  </g>
+</svg>

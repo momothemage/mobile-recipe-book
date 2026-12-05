@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-hysc" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F2FAF3"/>
+      <stop offset="100%" stop-color="#D2E8D6"/>
+    </radialGradient>
+    <radialGradient id="plate-hysc" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#F3F6F2"/>
+      <stop offset="100%" stop-color="#CED9CF"/>
+    </radialGradient>
+    <linearGradient id="sauce-hysc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C4B26"/>
+      <stop offset="100%" stop-color="#5B2B11"/>
+    </linearGradient>
+    <filter id="sh-hysc" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E4626" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-hysc)"/>
+  <!-- Oval-style ceramic serving plate -->
+  <g filter="url(#sh-hysc)">
+    <ellipse cx="400" cy="285" rx="236" ry="188" fill="url(#plate-hysc)" stroke="#C6D6C8" stroke-width="5"/>
+    <ellipse cx="400" cy="285" rx="202" ry="156" fill="#F5FBF5"/>
+  </g>
+  <!-- Crisp emerald lettuce leaves neatly layered -->
+  <g stroke="#297B35" stroke-width="2">
+    <path d="M236,282 C250,218 334,198 408,224 C368,266 286,304 236,282 Z" fill="#4EB453"/>
+    <path d="M564,282 C548,218 466,198 392,224 C432,266 514,304 564,282 Z" fill="#43A449"/>
+    <path d="M250,334 C282,386 368,392 426,348 C374,316 296,308 250,334 Z" fill="#52BA57"/>
+    <path d="M550,334 C518,386 432,392 374,348 C426,316 504,308 550,334 Z" fill="#46A94C"/>
+    <path d="M286,256 C324,200 448,198 510,256 C468,308 332,312 286,256 Z" fill="#63C765"/>
+    <path d="M288,318 C338,368 462,368 512,318 C462,276 338,276 288,318 Z" fill="#57BC5B"/>
+    <path d="M318,284 C364,234 446,236 488,286 C446,332 360,332 318,284 Z" fill="#77D476"/>
+  </g>
+  <!-- Crisp pale lettuce stems -->
+  <g fill="none" stroke="#E0F7DA" stroke-width="5.5" stroke-linecap="round" opacity="0.88">
+    <path d="M266,276 Q332,260 392,272"/>
+    <path d="M532,276 Q468,260 408,272"/>
+    <path d="M312,324 Q398,312 486,326"/>
+    <path d="M342,284 Q402,276 462,286"/>
+  </g>
+  <!-- Glossy amber oyster-sauce glaze drizzled across center -->
+  <g fill="url(#sauce-hysc)" opacity="0.88">
+    <path d="M320,264 C356,246 446,248 482,270 C492,284 470,308 432,314 C382,322 332,310 314,290 C306,278 310,270 320,264 Z"/>
+    <ellipse cx="472" cy="296" rx="22" ry="11" transform="rotate(14 472 296)"/>
+    <ellipse cx="326" cy="306" rx="20" ry="10" transform="rotate(-16 326 306)"/>
+  </g>
+  <!-- Gloss highlights on oyster sauce -->
+  <g fill="none" stroke="#EAB88C" stroke-width="3.5" stroke-linecap="round" opacity="0.65">
+    <path d="M342,268 Q396,256 452,270"/>
+    <path d="M352,296 Q400,304 444,296"/>
+  </g>
+  <!-- Fragrant golden minced garlic topping -->
+  <g fill="#FCE6A2" stroke="#D1A242" stroke-width="1.3">
+    <circle cx="366" cy="278" r="6"/>
+    <circle cx="384" cy="270" r="7"/>
+    <circle cx="404" cy="282" r="6.5"/>
+    <circle cx="422" cy="274" r="6"/>
+    <circle cx="440" cy="284" r="5.5"/>
+    <circle cx="388" cy="294" r="6"/>
+    <circle cx="412" cy="296" r="5.5"/>
+    <circle cx="352" cy="288" r="5"/>
+    <circle cx="430" cy="292" r="5"/>
+    <circle cx="396" cy="264" r="5"/>
+  </g>
+  <!-- Subtle red chili slivers for contrast -->
+  <g fill="#E53935">
+    <rect x="372" y="282" width="18" height="4.5" rx="2.2" transform="rotate(-18 381 284)"/>
+    <rect x="416" y="278" width="18" height="4.5" rx="2.2" transform="rotate(20 425 280)"/>
+  </g>
+</svg>

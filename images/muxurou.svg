@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-mxr" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF7EE"/>
+      <stop offset="100%" stop-color="#ECDAC1"/>
+    </radialGradient>
+    <radialGradient id="plate-mxr" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#D5CDBE"/>
+    </radialGradient>
+    <filter id="sh-mxr" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3214" flood-opacity="0.19"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-mxr)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-mxr)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-mxr)" stroke="#D4CBB8" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCF9F2"/>
+  </g>
+  <!-- Tender glossy seared pork slices -->
+  <g fill="#B96E42" stroke="#7E4220" stroke-width="2">
+    <ellipse cx="336" cy="254" rx="34" ry="20" transform="rotate(-18 336 254)"/>
+    <ellipse cx="452" cy="246" rx="34" ry="20" transform="rotate(20 452 246)"/>
+    <ellipse cx="364" cy="336" rx="34" ry="20" transform="rotate(14 364 336)"/>
+    <ellipse cx="468" cy="316" rx="32" ry="19" transform="rotate(-22 468 316)"/>
+    <ellipse cx="406" cy="288" rx="36" ry="21" transform="rotate(6 406 288)"/>
+  </g>
+  <!-- Crisp emerald cucumber diamond slices -->
+  <g>
+    <g transform="translate(302, 294) rotate(-14)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#52B656" stroke="#2B7C30" stroke-width="2.5"/>
+      <ellipse cx="0" cy="0" rx="22" ry="12" fill="#D5F2CD"/>
+    </g>
+    <g transform="translate(422, 224) rotate(22)">
+      <ellipse cx="0" cy="0" rx="28" ry="17" fill="#4BAE50" stroke="#2B7C30" stroke-width="2.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="11" fill="#D5F2CD"/>
+    </g>
+    <g transform="translate(486, 278) rotate(-26)">
+      <ellipse cx="0" cy="0" rx="28" ry="17" fill="#52B656" stroke="#2B7C30" stroke-width="2.5"/>
+      <ellipse cx="0" cy="0" rx="20" ry="11" fill="#D5F2CD"/>
+    </g>
+    <g transform="translate(422, 344) rotate(12)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#4BAE50" stroke="#2B7C30" stroke-width="2.5"/>
+      <ellipse cx="0" cy="0" rx="22" ry="12" fill="#D5F2CD"/>
+    </g>
+  </g>
+  <!-- Fluffy golden scrambled egg clouds -->
+  <g fill="#FFD34E" stroke="#E09E1B" stroke-width="2">
+    <path d="M342,216 C362,192 406,196 416,222 C406,248 358,250 342,216 Z"/>
+    <path d="M312,324 C334,300 378,304 388,332 C376,356 326,356 312,324 Z"/>
+    <path d="M432,272 C454,248 498,252 508,280 C496,304 446,304 432,272 Z"/>
+    <path d="M352,276 C374,252 418,256 426,282 C414,306 364,306 352,276 Z"/>
+  </g>
+  <!-- Dark glossy wood-ear mushrooms -->
+  <g fill="#3E322D" stroke="#241C19" stroke-width="2">
+    <path d="M388,242 C404,224 434,230 432,250 C422,266 392,262 388,242 Z"/>
+    <path d="M326,288 C342,272 372,278 368,298 C358,312 330,308 326,288 Z"/>
+    <path d="M442,318 C458,302 486,308 482,326 C472,340 446,336 442,318 Z"/>
+    <path d="M386,312 C402,298 428,302 426,320 C416,334 390,330 386,312 Z"/>
+  </g>
+  <!-- Bright orange carrot slices -->
+  <g fill="#F07C2A" stroke="#C05514" stroke-width="1.8">
+    <ellipse cx="364" cy="242" rx="18" ry="12" transform="rotate(-18 364 242)"/>
+    <ellipse cx="468" cy="236" rx="17" ry="11" transform="rotate(24 468 236)"/>
+    <ellipse cx="310" cy="340" rx="16" ry="11" transform="rotate(14 310 340)"/>
+    <ellipse cx="406" cy="356" rx="17" ry="11" transform="rotate(-12 406 356)"/>
+  </g>
+  <!-- Scallion garnish -->
+  <g fill="#45B44B">
+    <circle cx="394" cy="276" r="5"/>
+    <circle cx="436" cy="296" r="5"/>
+    <circle cx="358" cy="312" r="4.5"/>
+  </g>
+</svg>

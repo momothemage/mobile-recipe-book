@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-chjdb" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF7EC"/>
+      <stop offset="100%" stop-color="#EEDAC0"/>
+    </radialGradient>
+    <radialGradient id="plate-chjdb" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#D8D0C0"/>
+    </radialGradient>
+    <radialGradient id="pancake-chjdb" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FFE48F"/>
+      <stop offset="65%" stop-color="#F2BF54"/>
+      <stop offset="100%" stop-color="#D4922B"/>
+    </radialGradient>
+    <filter id="sh-chjdb" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3010" flood-opacity="0.19"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-chjdb)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-chjdb)">
+    <circle cx="400" cy="285" r="212" fill="url(#plate-chjdb)" stroke="#D6CCB8" stroke-width="5"/>
+    <circle cx="400" cy="285" r="184" fill="#FCF9F2"/>
+  </g>
+  <!-- Golden pan-seared scallion egg pancake sliced into 4 warm wedges -->
+  <g stroke="#B8761A" stroke-width="2.5">
+    <!-- Top-Left wedge -->
+    <path d="M394,279 L246,279 A148,148 0 0,1 394,131 Z" fill="url(#pancake-chjdb)"/>
+    <!-- Top-Right wedge -->
+    <path d="M406,279 L406,131 A148,148 0 0,1 554,279 Z" fill="url(#pancake-chjdb)"/>
+    <!-- Bottom-Right wedge -->
+    <path d="M406,291 L554,291 A148,148 0 0,1 406,439 Z" fill="url(#pancake-chjdb)"/>
+    <!-- Bottom-Left wedge -->
+    <path d="M394,291 L394,439 A148,148 0 0,1 246,291 Z" fill="url(#pancake-chjdb)"/>
+  </g>
+  <!-- Golden-brown pan-toasted blisters -->
+  <g fill="#C2781F" opacity="0.48">
+    <ellipse cx="332" cy="224" rx="28" ry="16" transform="rotate(-24 332 224)"/>
+    <ellipse cx="468" cy="218" rx="30" ry="17" transform="rotate(20 468 218)"/>
+    <ellipse cx="476" cy="346" rx="28" ry="16" transform="rotate(-18 476 346)"/>
+    <ellipse cx="328" cy="350" rx="30" ry="17" transform="rotate(26 328 350)"/>
+    <ellipse cx="364" cy="182" rx="18" ry="10" transform="rotate(10 364 182)"/>
+    <ellipse cx="446" cy="388" rx="19" ry="11" transform="rotate(-14 446 388)"/>
+    <ellipse cx="294" cy="256" rx="18" ry="10" transform="rotate(-8 294 256)"/>
+    <ellipse cx="508" cy="316" rx="18" ry="10" transform="rotate(16 508 316)"/>
+  </g>
+  <!-- Abundant chopped green scallion flecks embedded in the pancake -->
+  <g fill="#3DA844" stroke="#246E2A" stroke-width="1.2">
+    <ellipse cx="348" cy="242" rx="8" ry="4.5" transform="rotate(-20 348 242)"/>
+    <ellipse cx="312" cy="214" rx="7.5" ry="4" transform="rotate(18 312 214)"/>
+    <ellipse cx="368" cy="196" rx="7" ry="4" transform="rotate(-12 368 196)"/>
+    <ellipse cx="288" cy="252" rx="7.5" ry="4" transform="rotate(28 288 252)"/>
+    <ellipse cx="448" cy="244" rx="8" ry="4.5" transform="rotate(15 448 244)"/>
+    <ellipse cx="486" cy="214" rx="7.5" ry="4" transform="rotate(-24 486 214)"/>
+    <ellipse cx="436" cy="186" rx="7" ry="4" transform="rotate(22 436 186)"/>
+    <ellipse cx="514" cy="254" rx="7.5" ry="4" transform="rotate(-16 514 254)"/>
+    <ellipse cx="452" cy="326" rx="8" ry="4.5" transform="rotate(-18 452 326)"/>
+    <ellipse cx="496" cy="352" rx="7.5" ry="4" transform="rotate(24 496 352)"/>
+    <ellipse cx="436" cy="388" rx="7" ry="4" transform="rotate(-10 436 388)"/>
+    <ellipse cx="346" cy="332" rx="8" ry="4.5" transform="rotate(20 346 332)"/>
+    <ellipse cx="304" cy="356" rx="7.5" ry="4" transform="rotate(-22 304 356)"/>
+    <ellipse cx="364" cy="392" rx="7" ry="4" transform="rotate(14 364 392)"/>
+    <ellipse cx="286" cy="316" rx="7" ry="4" transform="rotate(-28 286 316)"/>
+  </g>
+  <!-- Toasted white sesame seeds scattered across -->
+  <g fill="#FFF7DF">
+    <ellipse cx="360" cy="222" rx="4" ry="2.2" transform="rotate(-15 360 222)"/>
+    <ellipse cx="440" cy="216" rx="4" ry="2.2" transform="rotate(20 440 216)"/>
+    <ellipse cx="476" cy="256" rx="4" ry="2.2" transform="rotate(-25 476 256)"/>
+    <ellipse cx="322" cy="258" rx="4" ry="2.2" transform="rotate(12 322 258)"/>
+    <ellipse cx="464" cy="356" rx="4" ry="2.2" transform="rotate(18 464 356)"/>
+    <ellipse cx="340" cy="364" rx="4" ry="2.2" transform="rotate(-18 340 364)"/>
+    <ellipse cx="426" cy="344" rx="4" ry="2.2" transform="rotate(8 426 344)"/>
+    <ellipse cx="372" cy="316" rx="4" ry="2.2" transform="rotate(-10 372 316)"/>
+  </g>
+</svg>

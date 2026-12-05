@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-pdsrz" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="100%" stop-color="#E5DAC8"/>
+    </radialGradient>
+    <radialGradient id="bowl-pdsrz" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6B7F77"/>
+      <stop offset="80%" stop-color="#4B5F57"/>
+      <stop offset="100%" stop-color="#32413B"/>
+    </radialGradient>
+    <radialGradient id="congee-pdsrz" cx="48%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="72%" stop-color="#F6F1E4"/>
+      <stop offset="100%" stop-color="#E6DEC9"/>
+    </radialGradient>
+    <filter id="sh-pdsrz" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#283630" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-pdsrz)"/>
+  <!-- Celadon-sage ceramic congee bowl -->
+  <g filter="url(#sh-pdsrz)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-pdsrz)" stroke="#8EA39A" stroke-width="6"/>
+    <circle cx="400" cy="285" r="175" fill="url(#congee-pdsrz)"/>
+  </g>
+  <!-- Creamy rice congee subtle texture ripples -->
+  <g fill="none" stroke="#E4DBC5" stroke-width="3.5" stroke-linecap="round" opacity="0.65">
+    <path d="M294,254 Q346,230 398,246"/>
+    <path d="M412,232 Q466,244 504,274"/>
+    <path d="M290,326 Q356,356 436,348"/>
+    <path d="M452,328 Q490,312 512,292"/>
+  </g>
+  <!-- Tender shredded lean pork strips -->
+  <g fill="#D8A788" stroke="#A67456" stroke-width="1.8">
+    <rect x="304" y="256" width="38" height="12" rx="6" transform="rotate(-18 323 262)"/>
+    <rect x="438" y="242" width="40" height="12" rx="6" transform="rotate(22 458 248)"/>
+    <rect x="336" y="328" width="40" height="12" rx="6" transform="rotate(14 356 334)"/>
+    <rect x="444" y="318" width="38" height="12" rx="6" transform="rotate(-20 463 324)"/>
+    <rect x="382" y="218" width="36" height="12" rx="6" transform="rotate(6 400 224)"/>
+    <rect x="296" y="300" width="34" height="11" rx="5.5" transform="rotate(26 313 305)"/>
+  </g>
+  <!-- Glossy amber-dark century egg (pidan) wedges with creamy gray-gold yolk -->
+  <g>
+    <g transform="translate(362, 266) rotate(-14)">
+      <path d="M-28,6 C-18,-22 18,-22 28,6 C16,20 -16,20 -28,6 Z" fill="#3B2B23" stroke="#1F1510" stroke-width="2"/>
+      <ellipse cx="0" cy="4" rx="14" ry="8" fill="#6F7462"/>
+    </g>
+    <g transform="translate(442, 278) rotate(24)">
+      <path d="M-28,6 C-18,-22 18,-22 28,6 C16,20 -16,20 -28,6 Z" fill="#3B2B23" stroke="#1F1510" stroke-width="2"/>
+      <ellipse cx="0" cy="4" rx="14" ry="8" fill="#6F7462"/>
+    </g>
+    <g transform="translate(402, 326) rotate(-8)">
+      <path d="M-26,6 C-16,-20 16,-20 26,6 C14,18 -14,18 -26,6 Z" fill="#3B2B23" stroke="#1F1510" stroke-width="2"/>
+      <ellipse cx="0" cy="4" rx="13" ry="7.5" fill="#6F7462"/>
+    </g>
+    <g transform="translate(328, 304) rotate(32)">
+      <path d="M-22,5 C-14,-16 14,-16 22,5 C12,15 -12,15 -22,5 Z" fill="#473329" stroke="#1F1510" stroke-width="2"/>
+      <ellipse cx="0" cy="3" rx="10" ry="6" fill="#777C68"/>
+    </g>
+  </g>
+  <!-- Fine ginger shreds -->
+  <g stroke="#E5C068" stroke-width="3" stroke-linecap="round">
+    <line x1="392" y1="262" x2="418" y2="256"/>
+    <line x1="376" y1="296" x2="404" y2="292"/>
+    <line x1="418" y1="306" x2="442" y2="300"/>
+  </g>
+  <!-- Bright green scallion rings & cilantro leaves in center -->
+  <g fill="#45B44B" stroke="#287A2E" stroke-width="1.3">
+    <circle cx="400" cy="278" r="6.5"/>
+    <circle cx="416" cy="264" r="5.5"/>
+    <circle cx="384" cy="288" r="5.5"/>
+    <circle cx="414" cy="296" r="5"/>
+    <circle cx="394" cy="252" r="5"/>
+    <path d="M366,240 C374,230 386,232 384,244 C376,248 368,246 366,240 Z"/>
+    <path d="M430,308 C438,298 450,300 448,312 C440,316 432,314 430,308 Z"/>
+  </g>
+  <!-- Gentle rising steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.58">
+    <path d="M342,108 C328,82 356,62 342,36"/>
+    <path d="M402,94 C388,68 416,48 402,22"/>
+    <path d="M460,110 C446,84 474,64 460,38"/>
+  </g>
+</svg>

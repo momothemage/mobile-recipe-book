@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-qjcd" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF9EC"/>
+      <stop offset="100%" stop-color="#ECE0BC"/>
+    </radialGradient>
+    <radialGradient id="plate-qjcd" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F5EE"/>
+      <stop offset="100%" stop-color="#D4D2C3"/>
+    </radialGradient>
+    <filter id="sh-qjcd" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3B12" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-qjcd)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-qjcd)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-qjcd)" stroke="#D0CEBE" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCFBF5"/>
+  </g>
+  <!-- Fluffy golden scrambled eggs -->
+  <g fill="#FFD449" stroke="#E29E1C" stroke-width="2.2">
+    <path d="M276,264 C298,224 362,218 386,256 C374,296 306,306 276,264 Z"/>
+    <path d="M402,232 C432,200 496,210 512,248 C496,288 424,284 402,232 Z"/>
+    <path d="M294,322 C322,286 384,292 402,332 C382,370 314,368 294,322 Z"/>
+    <path d="M412,316 C442,282 504,290 520,330 C498,368 430,364 412,316 Z"/>
+    <path d="M342,276 C372,240 436,244 456,284 C438,324 364,324 342,276 Z"/>
+  </g>
+  <!-- Soft bright egg highlights -->
+  <g fill="#FFF0A8" opacity="0.72">
+    <ellipse cx="328" cy="252" rx="22" ry="12" transform="rotate(-14 328 252)"/>
+    <ellipse cx="458" cy="238" rx="22" ry="12" transform="rotate(12 458 238)"/>
+    <ellipse cx="398" cy="278" rx="24" ry="12" transform="rotate(-8 398 278)"/>
+    <ellipse cx="346" cy="326" rx="20" ry="11" transform="rotate(10 346 326)"/>
+  </g>
+  <!-- Crisp emerald green pepper slices & chunks -->
+  <g fill="#3DA844" stroke="#246E2A" stroke-width="2.2">
+    <path d="M306,248 C332,226 368,236 376,254 C354,274 320,270 306,248 Z"/>
+    <path d="M430,256 C458,236 496,246 504,266 C480,286 444,280 430,256 Z"/>
+    <path d="M348,302 C376,282 414,292 422,312 C398,332 362,326 348,302 Z"/>
+    <path d="M380,224 C406,206 442,216 448,234 C426,252 392,246 380,224 Z"/>
+    <path d="M446,326 C472,306 506,314 512,334 C490,352 458,346 446,326 Z"/>
+    <path d="M278,304 C304,286 340,294 346,312 C324,330 292,324 278,304 Z"/>
+    <path d="M376,348 C404,330 438,338 444,356 C422,374 390,368 376,348 Z"/>
+  </g>
+  <!-- Light tiger-sear marks on green peppers -->
+  <g fill="none" stroke="#85E087" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M322,250 Q344,244 362,252"/>
+    <path d="M446,258 Q468,252 488,262"/>
+    <path d="M364,304 Q386,298 406,308"/>
+  </g>
+  <!-- Toasted minced garlic bits -->
+  <g fill="#FDE9B0" stroke="#D1A442" stroke-width="1.2">
+    <circle cx="386" cy="264" r="4.5"/>
+    <circle cx="424" cy="296" r="4.5"/>
+    <circle cx="348" cy="284" r="4"/>
+    <circle cx="452" cy="292" r="4"/>
+  </g>
+</svg>

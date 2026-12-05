@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-zjm" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCF6EE"/>
+      <stop offset="100%" stop-color="#EBD6BE"/>
+    </radialGradient>
+    <radialGradient id="bowl-zjm" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="85%" stop-color="#EDEAE1"/>
+      <stop offset="100%" stop-color="#CFC9BA"/>
+    </radialGradient>
+    <radialGradient id="sauce-zjm" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#75381A"/>
+      <stop offset="70%" stop-color="#52230E"/>
+      <stop offset="100%" stop-color="#361406"/>
+    </radialGradient>
+    <filter id="sh-zjm" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3E2410" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-zjm)"/>
+  <!-- Classic blue-and-white Beijing noodle bowl -->
+  <g filter="url(#sh-zjm)">
+    <circle cx="400" cy="285" r="208" fill="url(#bowl-zjm)" stroke="#3D6596" stroke-width="7"/>
+    <circle cx="400" cy="285" r="194" fill="none" stroke="#6E94BF" stroke-width="2.5" stroke-dasharray="10 6"/>
+    <circle cx="400" cy="285" r="176" fill="#FFFDF7"/>
+  </g>
+  <!-- Creamy hand-pulled wheat noodles -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#E3CF9E" stroke-width="11">
+      <path d="M276,274 C324,218 430,214 516,266"/>
+      <path d="M268,308 C334,262 442,258 526,306"/>
+      <path d="M286,342 C354,302 448,298 512,340"/>
+      <path d="M314,376 C376,346 446,344 492,372"/>
+      <path d="M302,242 C360,200 444,198 498,236"/>
+    </g>
+    <g stroke="#FFF8E5" stroke-width="7.5">
+      <path d="M280,272 C326,216 430,212 512,264"/>
+      <path d="M272,306 C336,260 442,256 522,304"/>
+      <path d="M290,340 C356,300 448,296 508,338"/>
+      <path d="M318,374 C378,344 444,342 488,370"/>
+      <path d="M306,240 C362,198 442,196 494,234"/>
+    </g>
+  </g>
+  <!-- Fresh colorful vegetable julienne toppings arranged around the bowl -->
+  <!-- Left: Crisp cucumber shreds -->
+  <g fill="none" stroke="#45B04C" stroke-width="6" stroke-linecap="round">
+    <path d="M262,252 Q288,284 274,334"/>
+    <path d="M278,244 Q306,282 292,340"/>
+    <path d="M294,250 Q318,284 306,336"/>
+    <path d="M250,272 Q270,298 262,326"/>
+  </g>
+  <!-- Right: Bright orange carrot shreds -->
+  <g fill="none" stroke="#F07E28" stroke-width="6" stroke-linecap="round">
+    <path d="M538,254 Q512,286 526,334"/>
+    <path d="M522,246 Q494,284 508,340"/>
+    <path d="M506,252 Q482,286 494,336"/>
+    <path d="M548,274 Q530,298 538,326"/>
+  </g>
+  <!-- Top: Crisp white bean sprouts / radish shreds -->
+  <g fill="none" stroke="#E9E5D5" stroke-width="5.5" stroke-linecap="round">
+    <path d="M342,172 Q396,154 456,174"/>
+    <path d="M332,188 Q398,170 468,188"/>
+    <path d="M348,202 Q400,188 452,202"/>
+  </g>
+  <!-- Generous glossy mound of rich dark zhajiang pork bean sauce in center -->
+  <g>
+    <path d="M326,272 C336,222 464,222 474,272 C484,320 444,352 400,350 C356,352 316,320 326,272 Z" fill="url(#sauce-zjm)" stroke="#2A0F04" stroke-width="2.5"/>
+    <!-- Diced pork belly cubes glazed in sauce -->
+    <g fill="#8F4B25" stroke="#3D1807" stroke-width="1.5">
+      <rect x="358" y="254" width="22" height="18" rx="5" transform="rotate(-12 369 263)"/>
+      <rect x="412" y="250" width="24" height="19" rx="5" transform="rotate(15 424 259)"/>
+      <rect x="382" y="294" width="24" height="19" rx="5" transform="rotate(-8 394 303)"/>
+      <rect x="424" y="292" width="21" height="17" rx="5" transform="rotate(20 434 300)"/>
+      <rect x="348" y="292" width="20" height="17" rx="5" transform="rotate(10 358 300)"/>
+    </g>
+    <!-- Glossy oil highlights on sauce -->
+    <g fill="none" stroke="#D9986A" stroke-width="3.5" stroke-linecap="round" opacity="0.55">
+      <path d="M352,248 Q394,236 436,248"/>
+      <path d="M366,326 Q400,336 434,324"/>
+    </g>
+  </g>
+  <!-- Fresh green scallion garnish on sauce -->
+  <g fill="#4CC252">
+    <circle cx="394" cy="272" r="6"/>
+    <circle cx="412" cy="284" r="5.5"/>
+    <circle cx="378" cy="284" r="5"/>
+  </g>
+</svg>

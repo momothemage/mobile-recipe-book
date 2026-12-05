@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-xgqc" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F4FAF3"/>
+      <stop offset="100%" stop-color="#D7E8D6"/>
+    </radialGradient>
+    <radialGradient id="plate-xgqc" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F3F6F1"/>
+      <stop offset="100%" stop-color="#CFD9CE"/>
+    </radialGradient>
+    <radialGradient id="cap-xgqc" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#9B6A42"/>
+      <stop offset="70%" stop-color="#6F4423"/>
+      <stop offset="100%" stop-color="#4A2B14"/>
+    </radialGradient>
+    <filter id="sh-xgqc" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#224527" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-xgqc)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-xgqc)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-xgqc)" stroke="#C8D6C7" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#F8FBF6"/>
+  </g>
+  <!-- Ring of vibrant baby bok choy leaves around outer edge -->
+  <g stroke="#226B2C" stroke-width="2">
+    <!-- Top -->
+    <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#3AA346"/>
+    <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    <!-- Top-Right -->
+    <g transform="rotate(52 400 285)">
+      <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#32943E"/>
+      <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    </g>
+    <!-- Bottom-Right -->
+    <g transform="rotate(104 400 285)">
+      <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#3EA94B"/>
+      <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    </g>
+    <!-- Bottom-Right 2 -->
+    <g transform="rotate(154 400 285)">
+      <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#359941"/>
+      <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    </g>
+    <!-- Bottom-Left -->
+    <g transform="rotate(206 400 285)">
+      <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#3DA74A"/>
+      <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    </g>
+    <!-- Left -->
+    <g transform="rotate(258 400 285)">
+      <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#32943E"/>
+      <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    </g>
+    <!-- Top-Left -->
+    <g transform="rotate(308 400 285)">
+      <path d="M360,152 C382,126 418,126 440,152 C432,192 414,218 400,224 C386,218 368,192 360,152 Z" fill="#3BA447"/>
+      <path d="M388,186 C394,206 406,206 412,186 C408,218 392,218 388,186 Z" fill="#E3F5DD" stroke="none"/>
+    </g>
+  </g>
+  <!-- Center glossy oyster sauce pool -->
+  <circle cx="400" cy="285" r="88" fill="#7D4924" opacity="0.22"/>
+  <!-- Plump star-scored shiitake mushrooms piled in center -->
+  <g>
+    <g transform="translate(362, 260)">
+      <ellipse cx="0" cy="0" rx="36" ry="30" fill="url(#cap-xgqc)" stroke="#442612" stroke-width="2"/>
+      <path d="M-16,-6 L16,6 M-6,14 L6,-14" stroke="#EEDBC2" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(440, 266)">
+      <ellipse cx="0" cy="0" rx="35" ry="29" fill="url(#cap-xgqc)" stroke="#442612" stroke-width="2"/>
+      <path d="M-15,-5 L15,5 M-5,13 L5,-13" stroke="#EEDBC2" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(374, 322)">
+      <ellipse cx="0" cy="0" rx="34" ry="28" fill="url(#cap-xgqc)" stroke="#442612" stroke-width="2"/>
+      <path d="M-14,-6 L14,6 M-6,12 L6,-12" stroke="#EEDBC2" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(432, 316)">
+      <ellipse cx="0" cy="0" rx="32" ry="26" fill="url(#cap-xgqc)" stroke="#442612" stroke-width="2"/>
+      <path d="M-13,-5 L13,5 M-5,11 L5,-11" stroke="#EEDBC2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(402, 286)">
+      <ellipse cx="0" cy="0" rx="38" ry="31" fill="url(#cap-xgqc)" stroke="#442612" stroke-width="2"/>
+      <path d="M-16,-8 L16,8 M-8,15 L8,-15 M-16,4 L16,-4" stroke="#F5E6D0" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- Minced garlic shimmer -->
+  <g fill="#FFF2C6" opacity="0.9">
+    <circle cx="344" cy="294" r="4"/>
+    <circle cx="458" cy="296" r="4"/>
+    <circle cx="400" cy="238" r="4.5"/>
+    <circle cx="402" cy="342" r="4"/>
+  </g>
+</svg>
