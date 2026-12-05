@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F9F4EC"/>
+      <stop offset="100%" stop-color="#E7D8C3"/>
+    </radialGradient>
+    <radialGradient id="pan3" cx="45%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#3E3B39"/>
+      <stop offset="80%" stop-color="#292624"/>
+      <stop offset="100%" stop-color="#191716"/>
+    </radialGradient>
+    <filter id="sh3" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#221912" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg3)"/>
+  <!-- Cast iron skillet -->
+  <g filter="url(#sh3)">
+    <rect x="575" y="255" width="165" height="44" rx="22" fill="#2A2725"/>
+    <circle cx="712" cy="277" r="10" fill="#E7D8C3"/>
+    <circle cx="390" cy="280" r="205" fill="url(#pan3)" stroke="#554F4B" stroke-width="8"/>
+    <circle cx="390" cy="280" r="174" fill="#3B2418" opacity="0.65"/>
+  </g>
+  <!-- Green chili slices (screw pepper) -->
+  <g>
+    <g transform="translate(310, 210) rotate(-25)">
+      <path d="M-45,-12 C-15,-22 25,-16 48,-2 C32,18 -18,22 -45,-12 Z" fill="#439639"/>
+      <path d="M-32,-8 C-10,-14 18,-10 34,-1" fill="none" stroke="#85D26E" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="10" cy="2" rx="14" ry="5" fill="#2B5624" opacity="0.5"/>
+    </g>
+    <g transform="translate(455, 225) rotate(20)">
+      <path d="M-48,-10 C-18,-22 26,-16 50,0 C32,18 -20,20 -48,-10 Z" fill="#388530"/>
+      <path d="M-32,-7 C-10,-14 18,-10 35,-1" fill="none" stroke="#85D26E" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(300, 325) rotate(35)">
+      <path d="M-46,-10 C-15,-20 25,-15 48,0 C30,18 -18,22 -46,-10 Z" fill="#4BA33F"/>
+      <path d="M-30,-6 C-8,-12 18,-9 34,0" fill="none" stroke="#9BE084" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(465, 338) rotate(-28)">
+      <path d="M-46,-10 C-16,-20 26,-14 48,0 C32,18 -18,20 -46,-10 Z" fill="#3B8D32"/>
+      <path d="M-30,-6 C-8,-12 18,-9 34,0" fill="none" stroke="#85D26E" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(385, 182) rotate(6)">
+      <path d="M-40,-10 C-14,-20 22,-15 42,0 C28,16 -16,18 -40,-10 Z" fill="#4AA03E"/>
+    </g>
+    <g transform="translate(388, 378) rotate(-8)">
+      <path d="M-44,-10 C-15,-20 25,-15 46,0 C30,17 -18,19 -44,-10 Z" fill="#3C8D33"/>
+    </g>
+  </g>
+  <!-- Stir-fried thin pork slices -->
+  <g>
+    <g transform="translate(355, 250) rotate(-15)">
+      <path d="M-42,-16 C-12,-28 24,-22 44,-6 C52,12 22,28 -18,22 C-45,18 -52,-4 -42,-16 Z" fill="#B7572A"/>
+      <path d="M-32,-8 C-8,-16 18,-12 34,-2" fill="none" stroke="#F0C195" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(435, 275) rotate(22)">
+      <path d="M-40,-15 C-12,-26 24,-20 42,-5 C48,12 20,26 -16,20 C-42,16 -48,-4 -40,-15 Z" fill="#A94B22"/>
+      <path d="M-30,-7 C-8,-15 18,-10 32,-1" fill="none" stroke="#F0C195" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(345, 315) rotate(12)">
+      <path d="M-40,-15 C-12,-26 24,-20 42,-5 C48,12 20,26 -16,20 C-42,16 -48,-4 -40,-15 Z" fill="#BD5E30"/>
+      <path d="M-30,-7 C-8,-15 18,-10 32,-1" fill="none" stroke="#F0C195" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(405, 225) rotate(-32)">
+      <path d="M-34,-12 C-10,-22 20,-16 36,-4 C42,10 16,22 -14,17 C-36,14 -42,-3 -34,-12 Z" fill="#AD4E25"/>
+      <path d="M-24,-5 C-6,-12 14,-8 26,-1" fill="none" stroke="#F0C195" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(408, 336) rotate(-18)">
+      <path d="M-36,-13 C-10,-23 22,-18 38,-4 C44,10 18,22 -14,18 C-38,14 -44,-3 -36,-13 Z" fill="#B55529"/>
+      <path d="M-26,-6 C-6,-13 15,-9 28,-1" fill="none" stroke="#F0C195" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- Red millet chili & garlic & fermented black beans -->
+  <g fill="#E53935">
+    <ellipse cx="385" cy="280" rx="10" ry="6" transform="rotate(25 385 280)"/>
+    <ellipse cx="330" cy="272" rx="9" ry="5.5" transform="rotate(-30 330 272)"/>
+    <ellipse cx="448" cy="312" rx="10" ry="6" transform="rotate(40 448 312)"/>
+    <ellipse cx="368" cy="212" rx="9" ry="5" transform="rotate(-15 368 212)"/>
+  </g>
+  <!-- Garlic slices -->
+  <g fill="#FFF3D1" stroke="#E0C38A" stroke-width="1.5">
+    <ellipse cx="372" cy="296" rx="11" ry="8" transform="rotate(15 372 296)"/>
+    <ellipse cx="422" cy="252" rx="10" ry="7" transform="rotate(-25 422 252)"/>
+    <ellipse cx="322" cy="296" rx="10" ry="7" transform="rotate(30 322 296)"/>
+  </g>
+  <!-- Black fermented beans -->
+  <g fill="#1F1612">
+    <circle cx="395" cy="260" r="4"/>
+    <circle cx="362" cy="274" r="4.5"/>
+    <circle cx="416" cy="306" r="4"/>
+    <circle cx="344" cy="238" r="4"/>
+    <circle cx="436" cy="242" r="4"/>
+  </g>
+</svg>

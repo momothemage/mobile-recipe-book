@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg6" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF5EE"/>
+      <stop offset="100%" stop-color="#EED8C7"/>
+    </radialGradient>
+    <radialGradient id="pot6" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#5B463B"/>
+      <stop offset="80%" stop-color="#3F2E25"/>
+      <stop offset="100%" stop-color="#2B1E18"/>
+    </radialGradient>
+    <radialGradient id="soup6" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F26B3A"/>
+      <stop offset="65%" stop-color="#D94520"/>
+      <stop offset="100%" stop-color="#AD2C12"/>
+    </radialGradient>
+    <filter id="sh6" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A2012" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg6)"/>
+  <!-- Clay pot handles & body -->
+  <g filter="url(#sh6)">
+    <ellipse cx="188" cy="285" rx="34" ry="22" fill="#443228"/>
+    <ellipse cx="612" cy="285" rx="34" ry="22" fill="#443228"/>
+    <circle cx="400" cy="285" r="202" fill="url(#pot6)" stroke="#755C4E" stroke-width="6"/>
+    <circle cx="400" cy="285" r="172" fill="url(#soup6)"/>
+  </g>
+  <!-- Broth sheen -->
+  <g fill="#FF9E6D" opacity="0.25">
+    <ellipse cx="340" cy="210" rx="52" ry="18" transform="rotate(-18 340 210)"/>
+    <ellipse cx="470" cy="355" rx="38" ry="14" transform="rotate(-18 470 355)"/>
+  </g>
+  <!-- Beef brisket chunks -->
+  <g>
+    <g transform="translate(335, 245) rotate(-12)">
+      <rect x="-36" y="-26" width="72" height="52" rx="16" fill="#6E2E19"/>
+      <path d="M-22,-10 C-6,-14 10,-6 24,-12" stroke="#9B4E34" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M-20,6 C-4,2 12,10 22,4" stroke="#9B4E34" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(458, 252) rotate(16)">
+      <rect x="-34" y="-24" width="68" height="48" rx="15" fill="#642714"/>
+      <path d="M-20,-8 C-4,-12 10,-4 22,-10" stroke="#964930" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(405, 340) rotate(-6)">
+      <rect x="-38" y="-26" width="76" height="52" rx="16" fill="#73311B"/>
+      <path d="M-24,-8 C-6,-12 12,-4 26,-10" stroke="#9F5338" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(310, 326) rotate(24)">
+      <rect x="-30" y="-22" width="60" height="44" rx="14" fill="#682A16"/>
+    </g>
+  </g>
+  <!-- Potato chunks -->
+  <g fill="#F6D57B" stroke="#E0B64F" stroke-width="2">
+    <rect x="372" y="180" width="54" height="42" rx="14" transform="rotate(12 399 201)"/>
+    <rect x="448" y="295" width="56" height="44" rx="14" transform="rotate(-14 476 317)"/>
+    <rect x="268" y="262" width="50" height="40" rx="13" transform="rotate(20 293 282)"/>
+  </g>
+  <!-- Stewed tomato pieces -->
+  <g fill="#E53924">
+    <path d="M368,295 C382,272 418,272 432,295 C414,312 386,312 368,295 Z"/>
+    <path d="M430,206 C442,188 472,188 484,206 C470,220 444,220 430,206 Z" transform="rotate(28 457 206)"/>
+    <path d="M332,368 C346,350 376,350 388,368 C374,382 346,382 332,368 Z" transform="rotate(-15 360 368)"/>
+  </g>
+  <!-- Scallion & cilantro garnish -->
+  <g fill="#48A846">
+    <circle cx="402" cy="272" r="7"/>
+    <circle cx="418" cy="282" r="6"/>
+    <circle cx="388" cy="285" r="5.5"/>
+    <circle cx="408" cy="296" r="5"/>
+    <circle cx="350" cy="288" r="5"/>
+    <circle cx="445" cy="276" r="5"/>
+  </g>
+  <!-- Rising steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5">
+    <path d="M340,105 C325,80 355,60 340,35"/>
+    <path d="M400,92 C385,67 415,47 400,22"/>
+    <path d="M460,108 C445,83 475,63 460,38"/>
+  </g>
+</svg>

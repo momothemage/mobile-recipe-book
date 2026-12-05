@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#faf6f0">
+  <title>私房小菜单 · 手机菜谱手账</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部栏 -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">🍲</div>
+        <div>
+          <h1 class="brand-title">
+            私房小菜单
+            <span class="brand-count" id="totalRecipeCount">0 道</span>
+          </h1>
+          <p class="brand-subtitle">家常特色菜 · 按原料随手查</p>
+        </div>
+      </div>
+      <button type="button" class="header-action-btn" id="btnOpenAdd">
+        <span>＋</span>
+        <span>记一道菜</span>
+      </button>
+    </header>
+
+    <main class="main-content">
+      <!-- 视图 1：全部菜谱 -->
+      <section class="view-section active" id="view-recipes" aria-label="全部菜谱">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="recipeSearchInput"
+            class="search-input"
+            placeholder="搜菜名、原料（如：牛肉、土豆、鸡蛋）或风味..."
+            autocomplete="off"
+          >
+          <button type="button" class="search-clear hidden" id="clearRecipeSearch" aria-label="清空搜索">✕</button>
+        </div>
+
+        <div class="category-strip" id="categoryStrip" role="tablist" aria-label="菜品分类"></div>
+
+        <div class="quick-ing-bar" id="quickIngBar"></div>
+
+        <div class="recipe-grid" id="recipeGrid"></div>
+        <div class="empty-state" id="recipeEmptyState" style="display: none;">
+          <div class="empty-icon">🥣</div>
+          <p class="empty-title">没有找到符合条件的菜谱</p>
+          <p class="empty-desc">试试换个关键词、切换分类，或者手动录入一道新菜吧</p>
+          <button type="button" class="btn btn-primary" id="btnEmptyAdd">＋ 录入新菜谱</button>
+        </div>
+      </section>
+
+      <!-- 视图 2：按原料找菜 -->
+      <section class="view-section" id="view-ingredients" aria-label="按原料查询">
+        <div class="ing-hero-card">
+          <h2 class="ing-hero-title">🥬 看看手里有什么料，能做什么菜</h2>
+          <p class="ing-hero-desc">点选一种或多种原料，自动帮你匹配菜谱并标出“已备齐”与“还缺什么料”。</p>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔎</span>
+            <input
+              type="search"
+              id="ingSearchInput"
+              class="search-input"
+              placeholder="快速筛选原料名，例如：牛肉、土豆、排骨..."
+              autocomplete="off"
+            >
+            <button type="button" class="search-clear hidden" id="clearIngSearch" aria-label="清空原料搜索">✕</button>
+          </div>
+        </div>
+
+        <!-- 已选原料控制条 -->
+        <div class="selected-bar" id="selectedIngBar" style="display: none;">
+          <div class="selected-bar-head">
+            <span class="selected-bar-title">已选原料（<span id="selectedIngCount">0</span>）</span>
+            <button type="button" class="text-btn" id="btnClearSelectedIng">清空重选</button>
+          </div>
+          <div class="selected-chips" id="selectedIngChips"></div>
+          <div class="match-controls">
+            <div class="segmented" role="group" aria-label="匹配模式">
+              <button type="button" class="segmented-btn active" id="modeSmart">智能推荐</button>
+              <button type="button" class="segmented-btn" id="modeAll">必须全含</button>
+            </div>
+            <label class="toggle-label">
+              <input type="checkbox" id="ignoreSeasoningToggle" checked>
+              <span>缺料计算忽略基础调料</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 原料标签云 -->
+        <div class="ing-picker-card">
+          <div class="ing-group-header">
+            <span class="ing-group-title">🥩 核心主料</span>
+            <span class="detail-section-hint">数字表示可用该料做的菜数</span>
+          </div>
+          <div class="ing-cloud" id="mainIngCloud"></div>
+
+          <div class="seasoning-section collapsed" id="subSection">
+            <div class="ing-group-header" style="margin-top: 12px;">
+              <span class="ing-group-title">🧄 配菜 &amp; 辅料 <span id="subCountLabel"></span></span>
+              <button type="button" class="text-btn" id="btnToggleSub">展开 ▾</button>
+            </div>
+            <div class="ing-cloud" id="subIngCloud"></div>
+          </div>
+
+          <div class="seasoning-section collapsed" id="seasoningSection">
+            <div class="ing-group-header" style="margin-top: 10px;">
+              <span class="ing-group-title">🧂 基础调料 <span id="seasoningCountLabel"></span></span>
+              <button type="button" class="text-btn" id="btnToggleSeasonings">展开 ▾</button>
+            </div>
+            <div class="ing-cloud" id="seasoningIngCloud"></div>
+          </div>
+        </div>
+
+        <!-- 匹配结果 -->
+        <div class="match-results-header">
+          <h3 class="match-results-title" id="matchResultsTitle">请选择原料开始查询</h3>
+          <span class="match-results-sub" id="matchResultsSub"></span>
+        </div>
+        <div class="match-list" id="matchResultsList"></div>
+      </section>
+
+      <!-- 视图 3：录入与数据管理 -->
+      <section class="view-section" id="view-manage" aria-label="菜单管理">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-num" id="statRecipes">0</div>
+            <div class="stat-label">收录菜谱</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="statIngredients">0</div>
+            <div class="stat-label">涵盖原料</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="statCategories">0</div>
+            <div class="stat-label">菜品分类</div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h3 class="panel-title">✍️ 手动录入新菜</h3>
+          <p class="panel-desc">支持上传手机相册照片（自动压缩）或填图片路径，把菜拆分为主料、辅料、调料，录入后立刻可按原料查询。</p>
+          <button type="button" class="btn btn-primary btn-full" id="btnManageAdd">＋ 新增一道特色菜</button>
+        </div>
+
+        <div class="panel-card">
+          <h3 class="panel-title">🔥 菜单高频核心食材</h3>
+          <p class="panel-desc">点任意食材，直接查看能做哪些菜：</p>
+          <div class="top-ing-list" id="topIngredientsList"></div>
+        </div>
+
+        <div class="panel-card">
+          <h3 class="panel-title">💾 数据备份与同步</h3>
+          <p class="panel-desc">你在手机浏览器中新增/编辑的菜谱会自动缓存在本地。如需同步到其它设备或永久写入代码，可以一键导出。</p>
+          <div class="action-grid">
+            <button type="button" class="btn btn-secondary" id="btnExportJs">📄 导出 recipes.js</button>
+            <button type="button" class="btn btn-secondary" id="btnExportJson">📦 导出 JSON 备份</button>
+            <button type="button" class="btn btn-secondary" id="btnImportJson">📥 导入 JSON 恢复</button>
+            <button type="button" class="btn btn-danger-soft" id="btnResetDefault">↺ 恢复内置菜单</button>
+          </div>
+          <input type="file" id="importFileInput" accept=".json,application/json" style="display: none;">
+        </div>
+      </section>
+    </main>
+
+    <!-- 底部导航 -->
+    <nav class="bottom-nav" aria-label="主导航">
+      <button type="button" class="nav-item active" data-tab="recipes">
+        <span class="nav-icon" aria-hidden="true">📖</span>
+        <span>全部菜谱</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="ingredients">
+        <span class="nav-icon" aria-hidden="true">🥬</span>
+        <span>按原料找</span>
+        <span class="nav-badge hidden" id="navIngBadge">0</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="manage">
+        <span class="nav-icon" aria-hidden="true">🗂️</span>
+        <span>录入管理</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- 菜谱详情抽屉 -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-sheet">
+      <div class="modal-topbar">
+        <h2 class="modal-topbar-title" id="detailModalTitle">菜谱详情</h2>
+        <button type="button" class="icon-close-btn" id="btnCloseDetail" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-scroll" id="detailContent"></div>
+    </div>
+  </div>
+
+  <!-- 新增 / 编辑菜谱抽屉 -->
+  <div class="modal-backdrop" id="editorModal" role="dialog" aria-modal="true" aria-labelledby="editorModalTitle">
+    <div class="modal-sheet">
+      <div class="modal-topbar">
+        <h2 class="modal-topbar-title" id="editorModalTitle">记一道新菜</h2>
+        <button type="button" class="icon-close-btn" id="btnCloseEditor" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-scroll">
+        <form class="form-body" id="recipeForm">
+          <input type="hidden" id="fId">
+
+          <div class="form-group">
+            <label class="form-label" for="fName">菜名 <span class="req">*</span></label>
+            <input type="text" id="fName" class="form-input" placeholder="例如：红烧排骨、青椒肉丝" required>
+          </div>
+
+          <div class="form-row-2 form-group">
+            <div>
+              <label class="form-label" for="fCategory">分类（多分类用逗号分隔）</label>
+              <input type="text" id="fCategory" class="form-input" list="categoryOptions" placeholder="如：主菜，汤菜">
+              <datalist id="categoryOptions">
+                <option value="主菜"></option>
+                <option value="汤菜"></option>
+                <option value="主菜，汤菜"></option>
+                <option value="辅菜"></option>
+                <option value="主食"></option>
+              </datalist>
+            </div>
+            <div>
+              <label class="form-label" for="fTime">耗时</label>
+              <input type="text" id="fTime" class="form-input" placeholder="例如：25分钟">
+            </div>
+          </div>
+
+          <div class="form-row-2 form-group">
+            <div>
+              <label class="form-label" for="fDifficulty">难度</label>
+              <select id="fDifficulty" class="form-select">
+                <option value="简单">简单</option>
+                <option value="适中">适中</option>
+                <option value="进阶">进阶</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="fServings">份量</label>
+              <input type="text" id="fServings" class="form-input" placeholder="例如：2-3人份">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">菜品配图（支持本地相册上传或填链接）</label>
+            <div class="image-upload-box">
+              <div class="image-preview-wrap" id="fImagePreview">暂无配图（保存后将自动生成专属卡片图）</div>
+              <input type="text" id="fImageUrl" class="form-input" placeholder="输入图片路径（如 images/xxx.jpg）或网络图片 URL">
+              <div class="image-controls">
+                <button type="button" class="btn btn-secondary" style="flex: 1; height: 36px; font-size: 13px;" id="btnPickImage">📷 从相册选图</button>
+                <button type="button" class="btn btn-danger-soft" style="height: 36px; font-size: 13px;" id="btnClearImage">清除</button>
+              </div>
+              <input type="file" id="fImageFile" accept="image/*" style="display: none;">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fTags">风味标签（用逗号或空格分隔）</label>
+            <input type="text" id="fTags" class="form-input" placeholder="例如：下饭 酸甜 快手菜">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fDesc">一句话亮点简介</label>
+            <textarea id="fDesc" class="form-textarea" rows="2" placeholder="描述一下这道菜的口感或特色..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">原料拆分 <span class="req">*</span></label>
+            <div class="quick-parse-box">
+              <input type="text" id="quickParseInput" class="form-input" placeholder="快捷录入，如：牛肉 500g，西红柿 3个，土豆 2个">
+              <button type="button" id="btnQuickParse">一键拆行</button>
+            </div>
+            <div class="ing-editor-list" id="ingEditorList"></div>
+            <button type="button" class="btn btn-secondary btn-full" style="height: 38px; font-size: 13px;" id="btnAddIngRow">＋ 添加一行原料</button>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fSteps">做法步骤（每行一步）</label>
+            <textarea id="fSteps" class="form-textarea" rows="5" placeholder="每输入完一步按回车换行，例如：&#10;食材洗净切块备用&#10;热锅凉油爆香姜蒜&#10;大火翻炒调味出锅"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fTips">私房小贴士（可选）</label>
+            <textarea id="fTips" class="form-textarea" rows="2" placeholder="记录火候、焯水、选材等避坑心得..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" style="height: 46px; font-size: 15px;">💾 保存菜谱</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

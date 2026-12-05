@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F3FAF4"/>
+      <stop offset="100%" stop-color="#D5EAD8"/>
+    </radialGradient>
+    <radialGradient id="plate" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F2F6F2"/>
+      <stop offset="100%" stop-color="#D3DFD4"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#214A29" flood-opacity="0.17"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate)" stroke="#CADCCB" stroke-width="5"/>
+    <circle cx="400" cy="285" r="178" fill="#EFF7EE"/>
+  </g>
+  <!-- Tender sauteed spinach leaves & stems -->
+  <g stroke="#1E6628" stroke-width="2">
+    <path d="M262,272 C275,205 348,185 402,226 C355,260 302,288 262,272 Z" fill="#2E8B3C"/>
+    <path d="M538,268 C525,202 452,185 398,228 C448,262 498,285 538,268 Z" fill="#277D34"/>
+    <path d="M268,318 C295,382 368,395 412,348 C362,320 308,302 268,318 Z" fill="#329440"/>
+    <path d="M532,320 C505,385 432,395 390,348 C442,320 492,302 532,320 Z" fill="#298137"/>
+    <path d="M312,248 C345,192 435,192 478,248 C438,295 352,298 312,248 Z" fill="#38A147"/>
+    <path d="M308,312 C348,368 442,372 486,315 C442,275 352,275 308,312 Z" fill="#2F8E3D"/>
+    <path d="M335,280 C372,232 435,234 468,282 C432,326 368,324 335,280 Z" fill="#43B052"/>
+  </g>
+  <!-- Spinach leaf veins & glossy sheen -->
+  <g fill="none" stroke="#85DC8E" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <path d="M352,278 Q400,264 448,280"/>
+    <path d="M302,248 Q352,228 395,242"/>
+    <path d="M405,332 Q452,322 496,336"/>
+  </g>
+  <!-- Pink spinach root tips hint -->
+  <g stroke="#D96B78" stroke-width="5" stroke-linecap="round">
+    <line x1="258" y1="292" x2="276" y2="288"/>
+    <line x1="524" y1="294" x2="542" y2="290"/>
+  </g>
+  <!-- Golden sautéed minced garlic & chili bits -->
+  <g fill="#FCE6A4" stroke="#DAB45D" stroke-width="1.5">
+    <ellipse cx="388" cy="270" rx="11" ry="7" transform="rotate(-15 388 270)"/>
+    <ellipse cx="416" cy="286" rx="10" ry="6.5" transform="rotate(20 416 286)"/>
+    <ellipse cx="372" cy="296" rx="9" ry="6" transform="rotate(30 372 296)"/>
+    <ellipse cx="430" cy="264" rx="9" ry="6" transform="rotate(-25 430 264)"/>
+    <ellipse cx="396" cy="312" rx="8" ry="5.5"/>
+  </g>
+  <g fill="#E53935">
+    <path d="M382,282 C394,274 408,276 416,284 C404,289 392,289 382,282 Z"/>
+    <path d="M412,250 C422,244 434,246 440,252 C430,256 420,256 412,250 Z" transform="rotate(24 426 250)"/>
+  </g>
+</svg>

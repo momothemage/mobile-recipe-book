@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF0"/>
+      <stop offset="100%" stop-color="#F5E5C8"/>
+    </radialGradient>
+    <radialGradient id="plate" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#EDF3F4"/>
+      <stop offset="100%" stop-color="#CEDDE0"/>
+    </radialGradient>
+    <radialGradient id="egg" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFE47A"/>
+      <stop offset="70%" stop-color="#F8C83E"/>
+      <stop offset="100%" stop-color="#E5A620"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5B4421" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <circle cx="400" cy="285" r="210" fill="url(#plate)" stroke="#D4E2E5" stroke-width="5"/>
+    <circle cx="400" cy="285" r="180" fill="none" stroke="#6B98A4" stroke-width="2" opacity="0.35"/>
+  </g>
+  <!-- Silky folded scrambled egg -->
+  <path d="M250,285 C245,215 310,165 395,172 C485,165 552,215 548,290 C550,365 480,410 398,402 C315,412 248,360 250,285 Z" fill="url(#egg)"/>
+  <!-- Silky folds and glossy highlights -->
+  <g fill="none" stroke="#FFF4B8" stroke-width="10" stroke-linecap="round" opacity="0.65">
+    <path d="M295,240 Q355,215 415,245"/>
+    <path d="M340,335 Q415,355 485,315"/>
+    <path d="M430,210 Q485,230 500,275"/>
+  </g>
+  <g fill="none" stroke="#DF9E1D" stroke-width="6" stroke-linecap="round" opacity="0.45">
+    <path d="M290,305 Q350,335 410,300"/>
+    <path d="M375,260 Q435,280 495,250"/>
+  </g>
+  <!-- Plump coral shrimp curls -->
+  <g stroke="#D95332" stroke-width="2">
+    <g transform="translate(325, 245) rotate(-25)">
+      <path d="M-28,8 C-26,-24 14,-30 28,-8 C34,2 24,18 10,16 C2,14 2,2 -6,0 C-14,-2 -18,12 -28,8 Z" fill="#FF8663"/>
+      <path d="M-12,-14 Q4,-18 16,-8" fill="none" stroke="#FFE1D2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(452, 238) rotate(30)">
+      <path d="M-28,8 C-26,-24 14,-30 28,-8 C34,2 24,18 10,16 C2,14 2,2 -6,0 C-14,-2 -18,12 -28,8 Z" fill="#FF7C57"/>
+      <path d="M-12,-14 Q4,-18 16,-8" fill="none" stroke="#FFE1D2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(395, 298) rotate(12)">
+      <path d="M-30,8 C-28,-26 16,-32 30,-8 C36,2 26,20 12,18 C2,16 2,2 -6,0 C-16,-2 -20,14 -30,8 Z" fill="#FF8663"/>
+      <path d="M-12,-15 Q4,-19 18,-8" fill="none" stroke="#FFE1D2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(322, 342) rotate(-60)">
+      <path d="M-26,7 C-24,-22 14,-28 26,-7 C32,2 22,16 9,14 C2,12 2,2 -5,0 C-13,-2 -17,11 -26,7 Z" fill="#FF7E59"/>
+      <path d="M-11,-13 Q3,-17 15,-7" fill="none" stroke="#FFE1D2" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(470, 330) rotate(115)">
+      <path d="M-26,7 C-24,-22 14,-28 26,-7 C32,2 22,16 9,14 C2,12 2,2 -5,0 C-13,-2 -17,11 -26,7 Z" fill="#FF8663"/>
+      <path d="M-11,-13 Q3,-17 15,-7" fill="none" stroke="#FFE1D2" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(390, 210) rotate(-8)">
+      <path d="M-24,7 C-22,-20 12,-25 24,-7 C29,2 20,15 8,13 C2,11 2,2 -5,0 C-12,-2 -16,10 -24,7 Z" fill="#FF7C57"/>
+    </g>
+  </g>
+  <!-- Fresh chopped green scallions -->
+  <g fill="#47A447" stroke="#2D772E" stroke-width="1.2">
+    <circle cx="372" cy="260" r="6"/>
+    <circle cx="426" cy="280" r="5.5"/>
+    <circle cx="356" cy="306" r="5"/>
+    <circle cx="415" cy="336" r="6"/>
+    <circle cx="452" cy="285" r="5"/>
+    <circle cx="348" cy="222" r="5"/>
+    <circle cx="422" cy="228" r="5"/>
+  </g>
+</svg>

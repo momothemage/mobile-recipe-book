@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF4EB"/>
+      <stop offset="100%" stop-color="#EBD3BE"/>
+    </radialGradient>
+    <radialGradient id="wok" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#4A423D"/>
+      <stop offset="80%" stop-color="#2F2926"/>
+      <stop offset="100%" stop-color="#1E1A18"/>
+    </radialGradient>
+    <radialGradient id="glaze" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9A3B16"/>
+      <stop offset="70%" stop-color="#70230A"/>
+      <stop offset="100%" stop-color="#4D1504"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#351C0E" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <circle cx="400" cy="285" r="210" fill="url(#wok)" stroke="#685E58" stroke-width="7"/>
+    <circle cx="400" cy="285" r="176" fill="url(#glaze)"/>
+  </g>
+  <!-- Braised golden-brown chicken chunks -->
+  <g stroke="#5E2009" stroke-width="2">
+    <g transform="translate(325, 228) rotate(-14)">
+      <path d="M-40,-18 C-18,-34 26,-30 42,-8 C48,14 18,32 -18,26 C-46,20 -50,-4 -40,-18 Z" fill="#C45C24"/>
+      <ellipse cx="-4" cy="-10" rx="18" ry="6" fill="#F4AE6B" opacity="0.55" stroke="none"/>
+    </g>
+    <g transform="translate(458, 224) rotate(16)">
+      <path d="M-38,-18 C-16,-32 24,-28 40,-8 C46,14 16,30 -18,24 C-44,18 -48,-4 -38,-18 Z" fill="#BA521E"/>
+      <ellipse cx="-2" cy="-9" rx="16" ry="5.5" fill="#F4AE6B" opacity="0.5" stroke="none"/>
+    </g>
+    <g transform="translate(396, 286) rotate(-6)">
+      <path d="M-44,-20 C-18,-36 28,-32 46,-8 C52,16 18,34 -20,28 C-48,22 -54,-4 -44,-20 Z" fill="#CE6429"/>
+      <ellipse cx="0" cy="-11" rx="20" ry="7" fill="#FFBE7B" opacity="0.6" stroke="none"/>
+    </g>
+    <g transform="translate(310, 322) rotate(22)">
+      <path d="M-36,-17 C-16,-30 22,-26 38,-7 C44,13 16,28 -16,22 C-42,16 -46,-4 -36,-17 Z" fill="#B54D1A"/>
+    </g>
+    <g transform="translate(476, 326) rotate(-20)">
+      <path d="M-38,-17 C-16,-30 24,-26 40,-7 C46,13 16,28 -18,22 C-42,16 -46,-4 -38,-17 Z" fill="#C15721"/>
+    </g>
+    <g transform="translate(392, 366) rotate(8)">
+      <path d="M-38,-16 C-16,-28 24,-26 40,-6 C44,12 16,26 -18,22 C-42,16 -46,-4 -38,-16 Z" fill="#B8501C"/>
+    </g>
+  </g>
+  <!-- Green & red bell pepper triangles -->
+  <g>
+    <polygon points="278,266 322,250 308,294" fill="#469F40" stroke="#2D6E29" stroke-width="2"/>
+    <polygon points="484,264 526,282 486,304" fill="#469F40" stroke="#2D6E29" stroke-width="2"/>
+    <polygon points="366,184 410,174 396,214" fill="#E53935" stroke="#A61D1A" stroke-width="2"/>
+    <polygon points="424,334 468,354 426,374" fill="#E53935" stroke="#A61D1A" stroke-width="2"/>
+    <polygon points="334,368 374,352 362,394" fill="#469F40" stroke="#2D6E29" stroke-width="2"/>
+  </g>
+  <!-- Whole roasted garlic cloves & dried chilies -->
+  <g fill="#F8E2B0" stroke="#D4AD64" stroke-width="1.5">
+    <ellipse cx="364" cy="242" rx="14" ry="10" transform="rotate(-25 364 242)"/>
+    <ellipse cx="448" cy="284" rx="13" ry="9" transform="rotate(20 448 284)"/>
+    <ellipse cx="352" cy="322" rx="13" ry="9" transform="rotate(15 352 322)"/>
+  </g>
+  <g fill="#C62828">
+    <path d="M405,232 C425,220 448,224 462,238 C444,244 422,244 405,232 Z"/>
+    <path d="M312,282 C330,270 352,274 366,286 C348,292 328,292 312,282 Z" transform="rotate(-24 339 282)"/>
+  </g>
+</svg>

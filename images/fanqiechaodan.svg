@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFF9EB"/>
+      <stop offset="100%" stop-color="#F7E4C8"/>
+    </radialGradient>
+    <radialGradient id="plate2" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F1F5F4"/>
+      <stop offset="100%" stop-color="#D7E1DF"/>
+    </radialGradient>
+    <radialGradient id="tomatoSauce" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F15A34"/>
+      <stop offset="75%" stop-color="#DF4122"/>
+      <stop offset="100%" stop-color="#C63117"/>
+    </radialGradient>
+    <filter id="sh2" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#59361C" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg2)"/>
+  <g filter="url(#sh2)">
+    <circle cx="400" cy="285" r="210" fill="url(#plate2)" stroke="#DCE6E3" stroke-width="5"/>
+    <circle cx="400" cy="285" r="186" fill="none" stroke="#85A79C" stroke-width="2" stroke-dasharray="10 6" opacity="0.45"/>
+    <circle cx="400" cy="285" r="158" fill="url(#tomatoSauce)" opacity="0.92"/>
+  </g>
+  <!-- Fluffy scrambled egg clouds -->
+  <g fill="#FFD14D" stroke="#F4B223" stroke-width="2">
+    <path d="M285,245 C270,210 315,180 355,198 C385,175 432,195 422,232 C448,255 412,298 372,282 C338,305 282,282 285,245 Z"/>
+    <path d="M398,278 C415,245 475,240 500,275 C528,295 510,352 465,355 C442,382 385,365 390,322 C372,308 380,285 398,278 Z"/>
+    <path d="M272,315 C262,282 308,265 338,288 C365,280 385,325 362,355 C345,385 285,378 278,342 C264,335 266,322 272,315 Z"/>
+    <path d="M425,188 C435,162 482,162 496,192 C518,205 508,248 472,248 C448,262 412,240 422,212 Z"/>
+  </g>
+  <!-- Egg highlights -->
+  <g fill="#FFF0A8" opacity="0.7">
+    <ellipse cx="342" cy="222" rx="22" ry="10" transform="rotate(-15 342 222)"/>
+    <ellipse cx="458" cy="300" rx="24" ry="11" transform="rotate(12 458 300)"/>
+    <ellipse cx="318" cy="322" rx="20" ry="9" transform="rotate(-10 318 322)"/>
+    <ellipse cx="468" cy="204" rx="18" ry="8" transform="rotate(18 468 204)"/>
+  </g>
+  <!-- Fresh tomato wedges -->
+  <g>
+    <g transform="translate(360, 268) rotate(-25)">
+      <path d="M-42,0 C-36,-32 36,-32 42,0 C24,18 -24,18 -42,0 Z" fill="#E3321D"/>
+      <path d="M-32,-2 C-26,-20 26,-20 32,-2 C18,10 -18,10 -32,-2 Z" fill="#FF6B52"/>
+      <ellipse cx="-10" cy="-6" rx="4" ry="2" fill="#FFE082"/>
+      <ellipse cx="8" cy="-8" rx="4" ry="2" fill="#FFE082"/>
+    </g>
+    <g transform="translate(442, 232) rotate(32)">
+      <path d="M-40,0 C-34,-30 34,-30 40,0 C22,16 -22,16 -40,0 Z" fill="#DA2A16"/>
+      <path d="M-30,-2 C-24,-18 24,-18 30,-2 C16,9 -16,9 -30,-2 Z" fill="#FF6B52"/>
+      <ellipse cx="-8" cy="-5" rx="3.5" ry="2" fill="#FFE082"/>
+      <ellipse cx="10" cy="-6" rx="3.5" ry="2" fill="#FFE082"/>
+    </g>
+    <g transform="translate(382, 365) rotate(12)">
+      <path d="M-42,0 C-36,-32 36,-32 42,0 C24,18 -24,18 -42,0 Z" fill="#E3321D"/>
+      <path d="M-32,-2 C-26,-20 26,-20 32,-2 C18,10 -18,10 -32,-2 Z" fill="#FF6B52"/>
+      <ellipse cx="-10" cy="-6" rx="4" ry="2" fill="#FFE082"/>
+      <ellipse cx="10" cy="-6" rx="4" ry="2" fill="#FFE082"/>
+    </g>
+    <g transform="translate(302, 275) rotate(-65)">
+      <path d="M-36,0 C-30,-28 30,-28 36,0 C20,15 -20,15 -36,0 Z" fill="#D92916"/>
+      <path d="M-26,-2 C-20,-16 20,-16 26,-2 C14,8 -14,8 -26,-2 Z" fill="#FF6B52"/>
+    </g>
+    <g transform="translate(490, 318) rotate(58)">
+      <path d="M-36,0 C-30,-28 30,-28 36,0 C20,15 -20,15 -36,0 Z" fill="#E3321D"/>
+      <path d="M-26,-2 C-20,-16 20,-16 26,-2 C14,8 -14,8 -26,-2 Z" fill="#FF6B52"/>
+    </g>
+  </g>
+  <!-- Chopped green scallion rings -->
+  <g fill="#45A049" stroke="#2E7D32" stroke-width="1.5">
+    <circle cx="385" cy="240" r="6"/>
+    <circle cx="408" cy="282" r="5.5"/>
+    <circle cx="350" cy="312" r="6"/>
+    <circle cx="430" cy="322" r="5"/>
+    <circle cx="325" cy="232" r="5"/>
+    <circle cx="458" cy="264" r="5.5"/>
+    <circle cx="395" cy="332" r="5"/>
+  </g>
+</svg>

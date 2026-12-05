@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F2F8F3"/>
+      <stop offset="100%" stop-color="#D9E8DC"/>
+    </radialGradient>
+    <radialGradient id="bowl" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#EEF4EE"/>
+      <stop offset="100%" stop-color="#CFDCD0"/>
+    </radialGradient>
+    <radialGradient id="soup" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="68%" stop-color="#F5EED8"/>
+      <stop offset="100%" stop-color="#E5D7B2"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2E4A35" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <circle cx="400" cy="285" r="208" fill="url(#bowl)" stroke="#C8DBC9" stroke-width="5"/>
+    <circle cx="400" cy="285" r="185" fill="none" stroke="#62946A" stroke-width="2" opacity="0.4"/>
+    <circle cx="400" cy="285" r="172" fill="url(#soup)"/>
+  </g>
+  <!-- Translucent winter melon slices -->
+  <g>
+    <g transform="translate(316, 232) rotate(-20)">
+      <rect x="-36" y="-26" width="72" height="52" rx="12" fill="#E3F2DE" stroke="#B6D9AC" stroke-width="3"/>
+      <rect x="-36" y="-26" width="72" height="9" rx="4" fill="#6BB363"/>
+    </g>
+    <g transform="translate(476, 240) rotate(24)">
+      <rect x="-36" y="-26" width="72" height="52" rx="12" fill="#E3F2DE" stroke="#B6D9AC" stroke-width="3"/>
+      <rect x="-36" y="-26" width="72" height="9" rx="4" fill="#6BB363"/>
+    </g>
+    <g transform="translate(330, 355) rotate(14)">
+      <rect x="-34" y="-25" width="68" height="50" rx="12" fill="#E6F4E1" stroke="#B6D9AC" stroke-width="3"/>
+      <rect x="-34" y="-25" width="68" height="8" rx="4" fill="#6BB363"/>
+    </g>
+    <g transform="translate(465, 344) rotate(-18)">
+      <rect x="-34" y="-25" width="68" height="50" rx="12" fill="#E3F2DE" stroke="#B6D9AC" stroke-width="3"/>
+      <rect x="-34" y="-25" width="68" height="8" rx="4" fill="#6BB363"/>
+    </g>
+  </g>
+  <!-- Pork ribs chunks -->
+  <g>
+    <g transform="translate(402, 224) rotate(6)">
+      <rect x="-42" y="-24" width="84" height="48" rx="20" fill="#B5836B"/>
+      <ellipse cx="-26" cy="0" rx="10" ry="13" fill="#F2E6DA"/>
+      <ellipse cx="26" cy="0" rx="10" ry="13" fill="#F2E6DA"/>
+    </g>
+    <g transform="translate(362, 294) rotate(-25)">
+      <rect x="-40" y="-23" width="80" height="46" rx="19" fill="#A9755D"/>
+      <ellipse cx="-25" cy="0" rx="9" ry="12" fill="#F2E6DA"/>
+      <ellipse cx="25" cy="0" rx="9" ry="12" fill="#F2E6DA"/>
+    </g>
+    <g transform="translate(442, 302) rotate(22)">
+      <rect x="-40" y="-23" width="80" height="46" rx="19" fill="#B07D65"/>
+      <ellipse cx="-25" cy="0" rx="9" ry="12" fill="#F2E6DA"/>
+      <ellipse cx="25" cy="0" rx="9" ry="12" fill="#F2E6DA"/>
+    </g>
+  </g>
+  <!-- Scallion rings & ginger -->
+  <g fill="#45A148">
+    <circle cx="395" cy="278" r="6"/>
+    <circle cx="412" cy="264" r="5"/>
+    <circle cx="384" cy="316" r="5.5"/>
+    <circle cx="430" cy="252" r="5"/>
+    <circle cx="356" cy="254" r="5"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <path d="M350,106 C336,80 364,60 350,34"/>
+    <path d="M404,92 C390,66 418,46 404,20"/>
+    <path d="M456,108 C442,82 470,62 456,36"/>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="100%" stop-color="#E4DDD2"/>
+    </radialGradient>
+    <radialGradient id="bowl" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#4A5A64"/>
+      <stop offset="80%" stop-color="#33414A"/>
+      <stop offset="100%" stop-color="#222D34"/>
+    </radialGradient>
+    <radialGradient id="broth" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFF9EB"/>
+      <stop offset="65%" stop-color="#F2E2BF"/>
+      <stop offset="100%" stop-color="#DFC79A"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#283138" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl)" stroke="#697B86" stroke-width="6"/>
+    <circle cx="400" cy="285" r="175" fill="url(#broth)"/>
+  </g>
+  <!-- Broth oil pearls -->
+  <g fill="#FFFDF6" opacity="0.65">
+    <circle cx="295" cy="225" r="7"/>
+    <circle cx="505" cy="240" r="6"/>
+    <circle cx="485" cy="368" r="8"/>
+    <circle cx="315" cy="378" r="5"/>
+  </g>
+  <!-- Translucent white radish chunks -->
+  <g fill="#FDFCF7" stroke="#E2DAC8" stroke-width="2.5">
+    <rect x="290" y="218" width="66" height="52" rx="14" transform="rotate(-14 323 244)"/>
+    <rect x="442" y="210" width="68" height="54" rx="14" transform="rotate(18 476 237)"/>
+    <rect x="366" y="334" width="70" height="54" rx="15" transform="rotate(-6 401 361)"/>
+    <rect x="275" y="302" width="60" height="48" rx="14" transform="rotate(24 305 326)"/>
+    <rect x="458" y="305" width="62" height="48" rx="14" transform="rotate(-22 489 329)"/>
+  </g>
+  <!-- Braised beef chunks -->
+  <g>
+    <g transform="translate(392, 232) rotate(8)">
+      <rect x="-38" y="-26" width="76" height="52" rx="16" fill="#7D4931"/>
+      <path d="M-24,-8 Q0,-14 24,-8" stroke="#A66B4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M-20,8 Q0,2 20,8" stroke="#A66B4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(342, 300) rotate(-18)">
+      <rect x="-36" y="-25" width="72" height="50" rx="16" fill="#703E27"/>
+      <path d="M-22,-6 Q0,-12 22,-6" stroke="#9B6044" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(442, 294) rotate(14)">
+      <rect x="-35" y="-24" width="70" height="48" rx="15" fill="#7A462E"/>
+      <path d="M-20,-6 Q0,-12 20,-6" stroke="#A4694D" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- Cilantro leaves & goji berries -->
+  <g fill="#429E48">
+    <path d="M396,282 C386,268 408,262 412,276 C424,268 430,288 414,292 C416,304 396,304 396,282 Z"/>
+    <path d="M360,256 C352,246 368,242 372,252 C382,246 384,260 374,264 Z"/>
+    <path d="M430,342 C422,332 438,328 442,338 C452,332 454,346 444,350 Z"/>
+  </g>
+  <g fill="#E53935">
+    <ellipse cx="386" cy="285" rx="7" ry="4" transform="rotate(-30 386 285)"/>
+    <ellipse cx="422" cy="252" rx="7" ry="4" transform="rotate(20 422 252)"/>
+    <ellipse cx="350" cy="355" rx="7" ry="4" transform="rotate(40 350 355)"/>
+  </g>
+  <!-- Steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <path d="M342,108 C328,82 356,62 342,36"/>
+    <path d="M402,94 C388,68 416,48 402,22"/>
+    <path d="M460,110 C446,84 474,64 460,38"/>
+  </g>
+</svg>

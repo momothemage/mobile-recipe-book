@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F2FAF7"/>
+      <stop offset="100%" stop-color="#D3ECE4"/>
+    </radialGradient>
+    <radialGradient id="pot" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#EEF5F2"/>
+      <stop offset="100%" stop-color="#C8DDD6"/>
+    </radialGradient>
+    <radialGradient id="soup" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F6F5E8"/>
+      <stop offset="100%" stop-color="#E6E4CC"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#224C42" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <!-- Little calamansi dipping sauce bowl -->
+  <g transform="translate(650, 420)" filter="url(#sh)">
+    <circle cx="0" cy="0" r="56" fill="#FFFFFF" stroke="#D2E0DC" stroke-width="4"/>
+    <circle cx="0" cy="0" r="40" fill="#6A3316"/>
+    <circle cx="-8" cy="-4" r="14" fill="#6BB344"/>
+    <circle cx="-8" cy="-4" r="9" fill="#C7E87A"/>
+    <circle cx="14" cy="10" r="6" fill="#E53935"/>
+  </g>
+  <!-- Main hotpot -->
+  <g filter="url(#sh)">
+    <circle cx="385" cy="285" r="204" fill="url(#pot)" stroke="#BBD6CE" stroke-width="6"/>
+    <circle cx="385" cy="285" r="172" fill="url(#soup)"/>
+  </g>
+  <!-- White coconut meat strips -->
+  <g fill="#FFFFFF" stroke="#DCE2D5" stroke-width="2">
+    <path d="M265,245 Q315,215 365,232 Q315,250 265,245 Z"/>
+    <path d="M415,205 Q468,215 505,250 Q458,242 415,205 Z"/>
+    <path d="M285,342 Q335,365 385,346 Q335,335 285,342 Z"/>
+    <path d="M430,362 Q475,338 502,302 Q470,342 430,362 Z"/>
+  </g>
+  <!-- Tender poached chicken pieces -->
+  <g stroke="#D9B77B" stroke-width="2">
+    <g transform="translate(345, 272) rotate(-14)">
+      <path d="M-40,-18 C-16,-32 26,-28 42,-8 C46,12 16,28 -18,22 C-44,18 -48,-4 -40,-18 Z" fill="#F8E2B4"/>
+      <path d="M-28,-10 Q0,-20 26,-8" fill="none" stroke="#FFF6DE" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(435, 278) rotate(18)">
+      <path d="M-38,-17 C-16,-30 24,-26 40,-7 C44,12 16,26 -18,20 C-42,16 -46,-4 -38,-17 Z" fill="#F4DA9E"/>
+      <path d="M-24,-8 Q0,-18 24,-6" fill="none" stroke="#FFF6DE" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(388, 336) rotate(-6)">
+      <path d="M-36,-16 C-14,-28 22,-24 38,-6 C42,12 14,26 -16,20 C-40,16 -44,-4 -36,-16 Z" fill="#F6DEA8"/>
+    </g>
+  </g>
+  <!-- Water chestnuts, red dates & goji berries -->
+  <g fill="#F8F3E6" stroke="#D5C8AE" stroke-width="2">
+    <circle cx="310" cy="296" r="18"/>
+    <circle cx="468" cy="236" r="17"/>
+    <circle cx="445" cy="346" r="16"/>
+  </g>
+  <g fill="#B92C23">
+    <ellipse cx="385" cy="212" rx="18" ry="12" transform="rotate(-10 385 212)"/>
+    <ellipse cx="315" cy="216" rx="16" ry="11" transform="rotate(24 315 216)"/>
+  </g>
+  <g fill="#E53935">
+    <ellipse cx="395" cy="264" rx="7" ry="4" transform="rotate(22 395 264)"/>
+    <ellipse cx="355" cy="316" rx="7" ry="4" transform="rotate(-30 355 316)"/>
+    <ellipse cx="428" cy="318" rx="7" ry="4" transform="rotate(15 428 318)"/>
+  </g>
+  <!-- Steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M335,108 C320,82 350,62 335,36"/>
+    <path d="M388,92 C373,66 403,46 388,20"/>
+    <path d="M440,108 C425,82 455,62 440,36"/>
+  </g>
+</svg>

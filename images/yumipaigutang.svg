@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFF9EC"/>
+      <stop offset="100%" stop-color="#F2DFBE"/>
+    </radialGradient>
+    <radialGradient id="pot" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6B5344"/>
+      <stop offset="80%" stop-color="#4B382C"/>
+      <stop offset="100%" stop-color="#33251D"/>
+    </radialGradient>
+    <radialGradient id="soup" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFF7DC"/>
+      <stop offset="68%" stop-color="#F5E1A8"/>
+      <stop offset="100%" stop-color="#E2C176"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3219" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <ellipse cx="192" cy="285" rx="30" ry="20" fill="#4B382C"/>
+    <ellipse cx="608" cy="285" rx="30" ry="20" fill="#4B382C"/>
+    <circle cx="400" cy="285" r="204" fill="url(#pot)" stroke="#846856" stroke-width="6"/>
+    <circle cx="400" cy="285" r="174" fill="url(#soup)"/>
+  </g>
+  <!-- Sweet corn rounds -->
+  <g>
+    <g transform="translate(318, 238) rotate(-18)">
+      <circle cx="0" cy="0" r="38" fill="#FFD13B" stroke="#E5A910" stroke-width="3"/>
+      <circle cx="0" cy="0" r="15" fill="#FFF3C2"/>
+      <g fill="#FFF0A0">
+        <circle cx="0" cy="-26" r="5"/><circle cx="19" cy="-18" r="5"/><circle cx="26" cy="0" r="5"/>
+        <circle cx="19" cy="18" r="5"/><circle cx="0" cy="26" r="5"/><circle cx="-19" cy="18" r="5"/>
+        <circle cx="-26" cy="0" r="5"/><circle cx="-19" cy="-18" r="5"/>
+      </g>
+    </g>
+    <g transform="translate(472, 245) rotate(22)">
+      <circle cx="0" cy="0" r="36" fill="#FFD13B" stroke="#E5A910" stroke-width="3"/>
+      <circle cx="0" cy="0" r="14" fill="#FFF3C2"/>
+      <g fill="#FFF0A0">
+        <circle cx="0" cy="-24" r="4.5"/><circle cx="18" cy="-17" r="4.5"/><circle cx="24" cy="0" r="4.5"/>
+        <circle cx="18" cy="17" r="4.5"/><circle cx="0" cy="24" r="4.5"/><circle cx="-18" cy="17" r="4.5"/>
+        <circle cx="-24" cy="0" r="4.5"/><circle cx="-18" cy="-17" r="4.5"/>
+      </g>
+    </g>
+    <g transform="translate(392, 360) rotate(8)">
+      <circle cx="0" cy="0" r="37" fill="#FFCA28" stroke="#E5A910" stroke-width="3"/>
+      <circle cx="0" cy="0" r="14" fill="#FFF3C2"/>
+      <g fill="#FFF0A0">
+        <circle cx="0" cy="-25" r="4.5"/><circle cx="18" cy="-18" r="4.5"/><circle cx="25" cy="0" r="4.5"/>
+        <circle cx="18" cy="18" r="4.5"/><circle cx="0" cy="25" r="4.5"/><circle cx="-18" cy="18" r="4.5"/>
+        <circle cx="-25" cy="0" r="4.5"/><circle cx="-18" cy="-18" r="4.5"/>
+      </g>
+    </g>
+  </g>
+  <!-- Potato chunks -->
+  <g fill="#F3D082" stroke="#D2A44D" stroke-width="2.5">
+    <rect x="266" y="256" width="52" height="38" rx="14" transform="rotate(-18 292 275)"/>
+    <rect x="470" y="294" width="50" height="36" rx="13" transform="rotate(24 495 312)"/>
+    <rect x="318" y="344" width="46" height="34" rx="12" transform="rotate(-8 341 361)"/>
+  </g>
+  <!-- Carrot rounds -->
+  <g fill="#F46E2A" stroke="#D14F12" stroke-width="2">
+    <circle cx="398" cy="206" r="24"/>
+    <circle cx="398" cy="206" r="11" fill="#FF9757" stroke="none"/>
+    <circle cx="298" cy="326" r="22"/>
+    <circle cx="298" cy="326" r="10" fill="#FF9757" stroke="none"/>
+    <circle cx="482" cy="330" r="23"/>
+    <circle cx="482" cy="330" r="10" fill="#FF9757" stroke="none"/>
+  </g>
+  <!-- Pork ribs -->
+  <g>
+    <g transform="translate(375, 286) rotate(-14)">
+      <rect x="-40" y="-23" width="80" height="46" rx="18" fill="#B57E64"/>
+      <ellipse cx="-24" cy="0" rx="9" ry="12" fill="#F4E9DD"/>
+      <ellipse cx="24" cy="0" rx="9" ry="12" fill="#F4E9DD"/>
+    </g>
+    <g transform="translate(442, 296) rotate(26)">
+      <rect x="-36" y="-21" width="72" height="42" rx="17" fill="#A87158"/>
+      <ellipse cx="-22" cy="0" rx="8" ry="11" fill="#F4E9DD"/>
+      <ellipse cx="22" cy="0" rx="8" ry="11" fill="#F4E9DD"/>
+    </g>
+  </g>
+  <!-- Goji & scallion -->
+  <g fill="#E53935">
+    <ellipse cx="416" cy="256" rx="7" ry="4" transform="rotate(-20 416 256)"/>
+    <ellipse cx="352" cy="328" rx="7" ry="4" transform="rotate(30 352 328)"/>
+    <ellipse cx="436" cy="342" rx="7" ry="4" transform="rotate(-35 436 342)"/>
+  </g>
+  <g fill="#45A049">
+    <circle cx="388" cy="260" r="5.5"/>
+    <circle cx="410" cy="316" r="5.5"/>
+    <circle cx="348" cy="285" r="5"/>
+  </g>
+</svg>

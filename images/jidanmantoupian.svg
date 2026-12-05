@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF0"/>
+      <stop offset="100%" stop-color="#F5E2BD"/>
+    </radialGradient>
+    <radialGradient id="plate" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#DFD4C4"/>
+    </radialGradient>
+    <linearGradient id="toast1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="55%" stop-color="#F3B834"/>
+      <stop offset="100%" stop-color="#D48418"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5E3C12" flood-opacity="0.18"/>
+    </filter>
+    <filter id="sliceSh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#5E3C12" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <ellipse cx="400" cy="285" rx="242" ry="192" fill="url(#plate)" stroke="#E4DAC9" stroke-width="5"/>
+    <ellipse cx="400" cy="285" rx="206" ry="158" fill="#FAF6EE"/>
+  </g>
+  <!-- Golden egg-coated steamed bun slices -->
+  <g filter="url(#sliceSh)" stroke="#B86B14" stroke-width="3">
+    <g transform="translate(305, 245) rotate(-18)">
+      <path d="M-66,28 C-66,-24 -36,-54 0,-54 C36,-54 66,-24 66,28 C66,44 48,50 0,50 C-48,50 -66,44 -66,28 Z" fill="url(#toast1)"/>
+      <path d="M-50,22 C-50,-16 -26,-38 0,-38 C26,-38 50,-16 50,22 C50,34 36,38 0,38 C-36,38 -50,34 -50,22 Z" fill="#FFE88A" stroke="none" opacity="0.5"/>
+    </g>
+    <g transform="translate(475, 248) rotate(16)">
+      <path d="M-66,28 C-66,-24 -36,-54 0,-54 C36,-54 66,-24 66,28 C66,44 48,50 0,50 C-48,50 -66,44 -66,28 Z" fill="url(#toast1)"/>
+      <path d="M-50,22 C-50,-16 -26,-38 0,-38 C26,-38 50,-16 50,22 C50,34 36,38 0,38 C-36,38 -50,34 -50,22 Z" fill="#FFE88A" stroke="none" opacity="0.5"/>
+    </g>
+    <g transform="translate(338, 338) rotate(8)">
+      <path d="M-66,28 C-66,-24 -36,-54 0,-54 C36,-54 66,-24 66,28 C66,44 48,50 0,50 C-48,50 -66,44 -66,28 Z" fill="url(#toast1)"/>
+      <path d="M-50,22 C-50,-16 -26,-38 0,-38 C26,-38 50,-16 50,22 C50,34 36,38 0,38 C-36,38 -50,34 -50,22 Z" fill="#FFE88A" stroke="none" opacity="0.5"/>
+    </g>
+    <g transform="translate(454, 336) rotate(-10)">
+      <path d="M-66,28 C-66,-24 -36,-54 0,-54 C36,-54 66,-24 66,28 C66,44 48,50 0,50 C-48,50 -66,44 -66,28 Z" fill="url(#toast1)"/>
+      <path d="M-50,22 C-50,-16 -26,-38 0,-38 C26,-38 50,-16 50,22 C50,34 36,38 0,38 C-36,38 -50,34 -50,22 Z" fill="#FFE88A" stroke="none" opacity="0.55"/>
+    </g>
+  </g>
+  <!-- Crisp brown sear marks -->
+  <g fill="#B35C0E" opacity="0.35">
+    <ellipse cx="295" cy="238" rx="18" ry="8" transform="rotate(-18 295 238)"/>
+    <ellipse cx="480" cy="242" rx="18" ry="8" transform="rotate(16 480 242)"/>
+    <ellipse cx="342" cy="332" rx="20" ry="9" transform="rotate(8 342 332)"/>
+    <ellipse cx="458" cy="330" rx="20" ry="9" transform="rotate(-10 458 330)"/>
+  </g>
+  <!-- Chopped scallions & toasted sesame -->
+  <g fill="#45A148">
+    <circle cx="312" cy="242" r="5"/>
+    <circle cx="468" cy="240" r="5"/>
+    <circle cx="332" cy="332" r="5.5"/>
+    <circle cx="448" cy="322" r="5"/>
+    <circle cx="466" cy="346" r="4.5"/>
+    <circle cx="292" cy="256" r="4.5"/>
+  </g>
+  <g fill="#FFFDF4">
+    <ellipse cx="322" cy="228" rx="3.5" ry="1.8" transform="rotate(25 322 228)"/>
+    <ellipse cx="485" cy="260" rx="3.5" ry="1.8" transform="rotate(-20 485 260)"/>
+    <ellipse cx="356" cy="346" rx="3.5" ry="1.8" transform="rotate(40 356 346)"/>
+    <ellipse cx="436" cy="344" rx="3.5" ry="1.8" transform="rotate(-30 436 344)"/>
+    <ellipse cx="305" cy="266" rx="3.5" ry="1.8" transform="rotate(10 305 266)"/>
+  </g>
+</svg>

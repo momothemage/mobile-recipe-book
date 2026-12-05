@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F8FBF3"/>
+      <stop offset="100%" stop-color="#E2EED6"/>
+    </radialGradient>
+    <radialGradient id="plate" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F2F4EF"/>
+      <stop offset="100%" stop-color="#D4DCCE"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#334B26" flood-opacity="0.17"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <ellipse cx="400" cy="285" rx="236" ry="190" fill="url(#plate)" stroke="#D3DFC8" stroke-width="5"/>
+    <ellipse cx="400" cy="285" rx="198" ry="155" fill="#F9F4E6"/>
+  </g>
+  <!-- Crisp green garlic scape segments -->
+  <g stroke-linecap="round">
+    <line x1="258" y1="258" x2="365" y2="210" stroke="#3F9A3D" stroke-width="14"/>
+    <line x1="262" y1="256" x2="362" y2="211" stroke="#6AC765" stroke-width="4"/>
+    <line x1="340" y1="224" x2="455" y2="198" stroke="#378B36" stroke-width="14"/>
+    <line x1="344" y1="223" x2="452" y2="199" stroke="#6AC765" stroke-width="4"/>
+    <line x1="425" y1="212" x2="538" y2="255" stroke="#45A243" stroke-width="14"/>
+    <line x1="429" y1="213" x2="535" y2="254" stroke="#75D16F" stroke-width="4"/>
+    <line x1="268" y1="312" x2="388" y2="285" stroke="#3D953B" stroke-width="14"/>
+    <line x1="272" y1="311" x2="385" y2="286" stroke="#6AC765" stroke-width="4"/>
+    <line x1="395" y1="292" x2="528" y2="318" stroke="#368934" stroke-width="14"/>
+    <line x1="399" y1="293" x2="524" y2="317" stroke="#6AC765" stroke-width="4"/>
+    <line x1="300" y1="358" x2="418" y2="342" stroke="#45A243" stroke-width="14"/>
+    <line x1="304" y1="357" x2="415" y2="343" stroke="#75D16F" stroke-width="4"/>
+    <line x1="422" y1="358" x2="518" y2="338" stroke="#3B9039" stroke-width="14"/>
+    <line x1="342" y1="252" x2="462" y2="265" stroke="#49AA46" stroke-width="14"/>
+  </g>
+  <!-- Stir-fried pork strips -->
+  <g stroke="#7A361A" stroke-width="2">
+    <path d="M312,248 Q352,226 392,248 Q352,272 312,248 Z" fill="#B55B31" transform="rotate(-12 352 248)"/>
+    <path d="M412,242 Q454,220 494,244 Q454,268 412,242 Z" fill="#A94F26" transform="rotate(18 453 244)"/>
+    <path d="M352,312 Q396,288 438,312 Q396,336 352,312 Z" fill="#BC6236" transform="rotate(-8 395 312)"/>
+    <path d="M275,286 Q314,266 352,286 Q314,308 275,286 Z" fill="#AC5229" transform="rotate(24 313 286)"/>
+    <path d="M448,308 Q488,288 524,310 Q488,332 448,308 Z" fill="#B55B31" transform="rotate(-22 486 310)"/>
+    <path d="M368,364 Q408,344 446,366 Q408,386 368,364 Z" fill="#A84E26" transform="rotate(10 407 365)"/>
+  </g>
+  <!-- Red chili dots & garlic -->
+  <g fill="#E53935">
+    <ellipse cx="385" cy="272" rx="10" ry="6" transform="rotate(-20 385 272)"/>
+    <ellipse cx="442" cy="285" rx="9" ry="5.5" transform="rotate(25 442 285)"/>
+    <ellipse cx="332" cy="332" rx="9" ry="5.5" transform="rotate(15 332 332)"/>
+    <ellipse cx="418" cy="222" rx="9" ry="5.5" transform="rotate(-35 418 222)"/>
+  </g>
+  <g fill="#FFF2CE">
+    <ellipse cx="362" cy="286" rx="9" ry="6"/>
+    <ellipse cx="468" cy="274" rx="8" ry="6"/>
+  </g>
+</svg>
