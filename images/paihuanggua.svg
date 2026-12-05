@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-phg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F2FAF3"/>
+      <stop offset="100%" stop-color="#D2E8D6"/>
+    </radialGradient>
+    <radialGradient id="plate-phg" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F4F8F4"/>
+      <stop offset="100%" stop-color="#CFE0D2"/>
+    </radialGradient>
+    <radialGradient id="dressing-phg" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#D94520" stop-opacity="0.58"/>
+      <stop offset="70%" stop-color="#B82C14" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9A200D" stop-opacity="0.04"/>
+    </radialGradient>
+    <filter id="sh-phg" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E4627" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-phg)"/>
+  <!-- Jade-tinted ceramic plate -->
+  <g filter="url(#sh-phg)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-phg)" stroke="#C0D8C4" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#F8FBF8"/>
+  </g>
+  <!-- Chili vinegar dressing pool -->
+  <circle cx="400" cy="288" r="138" fill="url(#dressing-phg)"/>
+  <!-- Smashed irregular crisp cucumber chunks (showing dark green peel + pale juicy flesh) -->
+  <g>
+    <!-- Chunk 1 -->
+    <g transform="translate(324, 224) rotate(-20)">
+      <path d="M-42,-16 Q0,-30 42,-14 L34,20 Q0,28 -36,18 Z" fill="#2A8438" stroke="#1C6026" stroke-width="2.5"/>
+      <path d="M-32,-6 Q0,-16 32,-6 L26,14 Q0,20 -28,12 Z" fill="#DDF5CF"/>
+      <ellipse cx="-8" cy="4" rx="5" ry="2.5" fill="#EFFBE6"/>
+      <ellipse cx="10" cy="5" rx="5" ry="2.5" fill="#EFFBE6"/>
+    </g>
+    <!-- Chunk 2 -->
+    <g transform="translate(464, 222) rotate(24)">
+      <path d="M-40,-16 Q0,-28 40,-14 L32,18 Q0,26 -34,16 Z" fill="#2E8E3D" stroke="#1C6026" stroke-width="2.5"/>
+      <path d="M-30,-6 Q0,-16 30,-6 L24,12 Q0,18 -26,10 Z" fill="#DFF6D2"/>
+      <ellipse cx="-6" cy="3" rx="5" ry="2.5" fill="#F2FDE9"/>
+      <ellipse cx="10" cy="4" rx="4.5" ry="2.2" fill="#F2FDE9"/>
+    </g>
+    <!-- Chunk 3 -->
+    <g transform="translate(296, 304) rotate(14)">
+      <path d="M-40,-15 Q0,-27 40,-13 L34,18 Q0,26 -34,16 Z" fill="#267D34" stroke="#1A5C24" stroke-width="2.5"/>
+      <path d="M-30,-5 Q0,-15 30,-5 L24,13 Q0,18 -26,11 Z" fill="#D9F3CA"/>
+      <ellipse cx="0" cy="4" rx="5" ry="2.5" fill="#EFFBE6"/>
+    </g>
+    <!-- Chunk 4 -->
+    <g transform="translate(492, 308) rotate(-18)">
+      <path d="M-40,-15 Q0,-27 40,-13 L34,18 Q0,26 -34,16 Z" fill="#2C893A" stroke="#1A5C24" stroke-width="2.5"/>
+      <path d="M-30,-5 Q0,-15 30,-5 L24,13 Q0,18 -26,11 Z" fill="#DFF6D2"/>
+      <ellipse cx="-8" cy="4" rx="4.5" ry="2.2" fill="#F2FDE9"/>
+      <ellipse cx="8" cy="4" rx="4.5" ry="2.2" fill="#F2FDE9"/>
+    </g>
+    <!-- Chunk 5 (bottom) -->
+    <g transform="translate(394, 362) rotate(-6)">
+      <path d="M-44,-16 Q0,-28 44,-14 L36,20 Q0,28 -38,18 Z" fill="#2B8639" stroke="#1C6026" stroke-width="2.5"/>
+      <path d="M-34,-6 Q0,-16 34,-6 L28,14 Q0,20 -28,12 Z" fill="#DCF4CE"/>
+      <ellipse cx="-9" cy="4" rx="5" ry="2.5" fill="#F0FCE8"/>
+      <ellipse cx="10" cy="4" rx="5" ry="2.5" fill="#F0FCE8"/>
+    </g>
+    <!-- Chunk 6 (center) -->
+    <g transform="translate(396, 282) rotate(10)">
+      <path d="M-46,-18 Q0,-32 46,-16 L38,22 Q0,30 -40,20 Z" fill="#329742" stroke="#1E682A" stroke-width="2.5"/>
+      <path d="M-36,-6 Q0,-18 36,-6 L28,15 Q0,22 -30,13 Z" fill="#E3F8D7"/>
+      <ellipse cx="-10" cy="4" rx="5.5" ry="2.6" fill="#F5FEF0"/>
+      <ellipse cx="10" cy="5" rx="5.5" ry="2.6" fill="#F5FEF0"/>
+    </g>
+  </g>
+  <!-- Crispy roasted peanuts -->
+  <g fill="#C67B42" stroke="#8C4E22" stroke-width="1.5">
+    <ellipse cx="352" cy="264" rx="13" ry="8.5" transform="rotate(-28 352 264)"/>
+    <ellipse cx="446" cy="266" rx="13" ry="8.5" transform="rotate(22 446 266)"/>
+    <ellipse cx="348" cy="336" rx="12.5" ry="8" transform="rotate(15 348 336)"/>
+    <ellipse cx="448" cy="340" rx="12.5" ry="8" transform="rotate(-24 448 340)"/>
+    <ellipse cx="404" cy="222" rx="12" ry="8" transform="rotate(8 404 222)"/>
+  </g>
+  <!-- Minced raw garlic & ruby chili rings -->
+  <g fill="#FFF9E6" stroke="#E0D2A8" stroke-width="1">
+    <circle cx="384" cy="276" r="5"/>
+    <circle cx="412" cy="292" r="4.5"/>
+    <circle cx="332" cy="230" r="4.5"/>
+    <circle cx="462" cy="234" r="4.5"/>
+    <circle cx="390" cy="356" r="5"/>
+    <circle cx="308" cy="304" r="4.5"/>
+  </g>
+  <g fill="#E53935" stroke="#B71C1C" stroke-width="1">
+    <circle cx="402" cy="280" r="6"/>
+    <circle cx="364" cy="316" r="5.5"/>
+    <circle cx="436" cy="250" r="5.5"/>
+    <circle cx="466" cy="316" r="5"/>
+  </g>
+  <!-- Fresh cilantro leaves -->
+  <g fill="#3DA847">
+    <path d="M396,262 C386,248 408,242 412,256 C424,248 430,268 414,272 C416,284 396,284 396,262 Z"/>
+    <path d="M342,292 C334,282 350,278 354,288 C362,282 366,296 356,300 Z"/>
+  </g>
+</svg>

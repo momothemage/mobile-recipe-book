@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-dcf" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF8EC"/>
+      <stop offset="100%" stop-color="#EEDBB8"/>
+    </radialGradient>
+    <radialGradient id="bowl-dcf" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#F2F4F8"/>
+      <stop offset="100%" stop-color="#CFD7E4"/>
+    </radialGradient>
+    <radialGradient id="rice-dcf" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFF5C8"/>
+      <stop offset="68%" stop-color="#F8DC88"/>
+      <stop offset="100%" stop-color="#E3BA54"/>
+    </radialGradient>
+    <filter id="sh-dcf" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3512" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-dcf)"/>
+  <!-- Blue-rimmed porcelain rice bowl -->
+  <g filter="url(#sh-dcf)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-dcf)" stroke="#4C6D94" stroke-width="7"/>
+    <circle cx="400" cy="285" r="186" fill="none" stroke="#8FA9C7" stroke-width="2" stroke-dasharray="10 6"/>
+    <circle cx="400" cy="285" r="172" fill="url(#rice-dcf)"/>
+  </g>
+  <!-- Individual golden egg-coated rice grains texture -->
+  <g fill="#FFFBEA" opacity="0.8">
+    <ellipse cx="308" cy="206" rx="7" ry="3.5" transform="rotate(30 308 206)"/>
+    <ellipse cx="352" cy="184" rx="7" ry="3.5" transform="rotate(-22 352 184)"/>
+    <ellipse cx="446" cy="190" rx="7" ry="3.5" transform="rotate(40 446 190)"/>
+    <ellipse cx="496" cy="236" rx="7" ry="3.5" transform="rotate(-15 496 236)"/>
+    <ellipse cx="282" cy="316" rx="7" ry="3.5" transform="rotate(18 282 316)"/>
+    <ellipse cx="494" cy="340" rx="7" ry="3.5" transform="rotate(-32 494 340)"/>
+    <ellipse cx="412" cy="396" rx="7" ry="3.5" transform="rotate(24 412 396)"/>
+    <ellipse cx="340" cy="382" rx="7" ry="3.5" transform="rotate(-18 340 382)"/>
+    <ellipse cx="394" cy="260" rx="6.5" ry="3.2" transform="rotate(12 394 260)"/>
+    <ellipse cx="436" cy="316" rx="6.5" ry="3.2" transform="rotate(-28 436 316)"/>
+    <ellipse cx="354" cy="306" rx="6.5" ry="3.2" transform="rotate(35 354 306)"/>
+  </g>
+  <!-- Fluffy golden scrambled egg chunks -->
+  <g fill="#FFD13B" stroke="#E5A81E" stroke-width="2">
+    <path d="M312,238 C326,216 364,218 374,240 C366,262 324,264 312,238 Z"/>
+    <path d="M432,226 C450,208 486,216 492,240 C478,260 440,256 432,226 Z"/>
+    <path d="M292,298 C310,278 348,284 356,308 C342,328 302,324 292,298 Z"/>
+    <path d="M446,314 C464,296 498,302 504,326 C490,346 452,342 446,314 Z"/>
+    <path d="M372,342 C392,322 430,328 436,352 C422,374 380,370 372,342 Z"/>
+    <path d="M376,266 C394,248 430,252 436,276 C422,296 384,292 376,266 Z"/>
+  </g>
+  <!-- Rosy diced ham cubes -->
+  <g fill="#E86F76" stroke="#C04A52" stroke-width="1.5">
+    <rect x="372" y="210" width="22" height="20" rx="5" transform="rotate(14 383 220)"/>
+    <rect x="336" y="274" width="22" height="20" rx="5" transform="rotate(-18 347 284)"/>
+    <rect x="442" y="270" width="22" height="20" rx="5" transform="rotate(24 453 280)"/>
+    <rect x="394" y="302" width="22" height="20" rx="5" transform="rotate(-10 405 312)"/>
+    <rect x="336" y="346" width="20" height="18" rx="5" transform="rotate(20 346 355)"/>
+    <rect x="434" y="358" width="20" height="18" rx="5" transform="rotate(-22 444 367)"/>
+  </g>
+  <!-- Diced bright orange carrots -->
+  <g fill="#F57C20">
+    <rect x="414" y="238" width="16" height="16" rx="4" transform="rotate(20 422 246)"/>
+    <rect x="316" y="264" width="15" height="15" rx="4" transform="rotate(-15 323 271)"/>
+    <rect x="470" y="290" width="16" height="16" rx="4" transform="rotate(30 478 298)"/>
+    <rect x="366" y="324" width="15" height="15" rx="4" transform="rotate(-24 373 331)"/>
+    <rect x="424" y="338" width="15" height="15" rx="4" transform="rotate(12 431 345)"/>
+  </g>
+  <!-- Sweet green peas -->
+  <g fill="#4EB648" stroke="#31852C" stroke-width="1.2">
+    <circle cx="394" cy="242" r="8"/>
+    <circle cx="364" cy="296" r="8"/>
+    <circle cx="430" cy="294" r="8"/>
+    <circle cx="326" cy="326" r="7.5"/>
+    <circle cx="472" cy="260" r="7.5"/>
+    <circle cx="408" cy="368" r="7.5"/>
+  </g>
+  <!-- Fresh chopped scallions -->
+  <g fill="#2E8B36">
+    <circle cx="404" cy="278" r="5.5"/>
+    <circle cx="382" cy="264" r="5"/>
+    <circle cx="420" cy="316" r="5"/>
+    <circle cx="352" cy="246" r="4.5"/>
+    <circle cx="458" cy="336" r="4.5"/>
+  </g>
+</svg>

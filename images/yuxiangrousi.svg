@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-yxrs" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF4EC"/>
+      <stop offset="100%" stop-color="#EDD4BE"/>
+    </radialGradient>
+    <radialGradient id="plate-yxrs" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F7F2EB"/>
+      <stop offset="100%" stop-color="#DCD0C2"/>
+    </radialGradient>
+    <radialGradient id="sauce-yxrs" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#D44A24" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#B83618" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#9A260E" stop-opacity="0.06"/>
+    </radialGradient>
+    <filter id="sh-yxrs" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A1E10" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-yxrs)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-yxrs)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-yxrs)" stroke="#D5C6B6" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCF9F4"/>
+  </g>
+  <!-- Glossy yuxiang reddish sauce base -->
+  <circle cx="400" cy="288" r="145" fill="url(#sauce-yxrs)"/>
+  <!-- Dark curly wood-ear mushroom strips -->
+  <g fill="none" stroke="#2D2522" stroke-width="11" stroke-linecap="round">
+    <path d="M292,260 Q328,238 358,262"/>
+    <path d="M432,216 Q468,205 496,238"/>
+    <path d="M312,336 Q348,354 388,332"/>
+    <path d="M436,340 Q474,352 504,318"/>
+    <path d="M368,274 Q404,252 436,278"/>
+    <path d="M394,308 Q428,326 458,296"/>
+  </g>
+  <!-- Crisp green pepper strips -->
+  <g fill="none" stroke="#3FA142" stroke-width="9" stroke-linecap="round">
+    <path d="M286,294 Q326,278 364,298"/>
+    <path d="M358,214 Q402,200 442,226"/>
+    <path d="M436,264 Q478,248 514,274"/>
+    <path d="M336,360 Q382,376 426,356"/>
+    <path d="M376,248 Q416,236 450,256"/>
+    <path d="M412,324 Q454,312 488,334"/>
+  </g>
+  <!-- Bright orange carrot julienne -->
+  <g fill="none" stroke="#F06F22" stroke-width="8" stroke-linecap="round">
+    <path d="M306,236 Q348,220 388,242"/>
+    <path d="M422,238 Q462,222 498,250"/>
+    <path d="M296,318 Q338,306 378,328"/>
+    <path d="M410,362 Q452,348 486,368"/>
+    <path d="M350,288 Q392,272 432,294"/>
+    <path d="M364,334 Q402,318 440,336"/>
+  </g>
+  <!-- Tender glossy shredded pork -->
+  <g fill="none" stroke="#9B4625" stroke-width="11" stroke-linecap="round">
+    <path d="M318,268 Q358,248 396,268"/>
+    <path d="M388,232 Q430,218 468,242"/>
+    <path d="M334,308 Q376,292 418,312"/>
+    <path d="M416,286 Q456,270 494,294"/>
+    <path d="M356,348 Q398,334 438,352"/>
+    <path d="M300,282 Q336,266 370,286"/>
+  </g>
+  <!-- Sauce highlights on shreds -->
+  <g fill="none" stroke="#F59E70" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <path d="M330,264 Q358,252 384,262"/>
+    <path d="M396,230 Q426,220 456,236"/>
+    <path d="M346,304 Q376,294 406,306"/>
+    <path d="M428,284 Q456,274 482,288"/>
+  </g>
+  <!-- Chopped ginger/garlic & green onion accent -->
+  <g fill="#FCE9B5">
+    <circle cx="386" cy="278" r="4"/>
+    <circle cx="418" cy="264" r="3.5"/>
+    <circle cx="362" cy="316" r="3.5"/>
+    <circle cx="446" cy="304" r="4"/>
+  </g>
+  <g fill="#4CB850">
+    <circle cx="402" cy="288" r="5.5"/>
+    <circle cx="380" cy="256" r="5"/>
+    <circle cx="430" cy="296" r="5"/>
+  </g>
+</svg>

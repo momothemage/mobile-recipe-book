@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-zcdh" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F4F8F6"/>
+      <stop offset="100%" stop-color="#D7E5E0"/>
+    </radialGradient>
+    <radialGradient id="bowl-zcdh" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6B8B8D"/>
+      <stop offset="80%" stop-color="#4B6A6C"/>
+      <stop offset="100%" stop-color="#334C4E"/>
+    </radialGradient>
+    <radialGradient id="broth-zcdh" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFBE8"/>
+      <stop offset="65%" stop-color="#F4E5B8"/>
+      <stop offset="100%" stop-color="#DFC88A"/>
+    </radialGradient>
+    <filter id="sh-zcdh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#253E40" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-zcdh)"/>
+  <!-- Celadon porcelain soup bowl -->
+  <g filter="url(#sh-zcdh)">
+    <circle cx="400" cy="285" r="206" fill="url(#bowl-zcdh)" stroke="#89A8AA" stroke-width="6"/>
+    <circle cx="400" cy="285" r="175" fill="url(#broth-zcdh)"/>
+  </g>
+  <!-- Sesame oil droplets -->
+  <g fill="#FFFDF4" opacity="0.65">
+    <circle cx="294" cy="232" r="7"/>
+    <circle cx="508" cy="248" r="6"/>
+    <circle cx="486" cy="368" r="8"/>
+    <circle cx="318" cy="378" r="6"/>
+    <circle cx="440" cy="190" r="5"/>
+  </g>
+  <!-- Floating dark purple-black laver / seaweed ribbons -->
+  <g fill="#2C2634" opacity="0.88">
+    <path d="M276,262 C308,236 352,258 378,234 C384,256 346,282 312,286 C290,288 272,276 276,262 Z"/>
+    <path d="M418,220 C456,204 504,226 520,256 C492,272 454,256 424,250 C408,246 406,226 418,220 Z"/>
+    <path d="M288,332 C320,312 364,332 394,352 C370,378 322,374 294,356 C282,348 280,338 288,332 Z"/>
+    <path d="M416,336 C452,312 496,304 522,326 C504,362 456,374 422,360 C408,354 408,342 416,336 Z"/>
+    <path d="M358,284 C390,262 436,272 454,296 C428,318 380,314 358,298 Z"/>
+  </g>
+  <!-- Silky feathery golden egg flower ribbons -->
+  <g fill="#FFE169" stroke="#F0BD38" stroke-width="1.5" opacity="0.95">
+    <path d="M310,218 C342,196 396,204 418,230 C394,244 352,240 318,236 C304,234 302,224 310,218 Z"/>
+    <path d="M286,294 C324,274 374,284 394,310 C364,328 318,322 290,312 Z"/>
+    <path d="M418,266 C458,248 504,264 516,292 C486,310 442,300 416,288 Z"/>
+    <path d="M354,344 C394,324 446,332 468,360 C438,382 382,380 354,362 Z"/>
+    <path d="M372,248 C398,236 428,246 438,266 C414,278 384,272 372,258 Z"/>
+  </g>
+  <!-- Tiny pale pink dried shrimp (xiapi) -->
+  <g fill="#F4A582" stroke="#D47B56" stroke-width="1.2">
+    <path d="M354,264 C362,258 370,264 366,272" fill="none" stroke="#EA8E68" stroke-width="5" stroke-linecap="round"/>
+    <path d="M446,286 C454,280 462,286 458,294" fill="none" stroke="#EA8E68" stroke-width="5" stroke-linecap="round"/>
+    <path d="M392,324 C400,318 408,324 404,332" fill="none" stroke="#EA8E68" stroke-width="5" stroke-linecap="round"/>
+    <path d="M332,328 C340,322 348,328 344,336" fill="none" stroke="#EA8E68" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Fresh emerald scallion rings -->
+  <g fill="#45AD4B" stroke="#2D7E32" stroke-width="1.2">
+    <circle cx="394" cy="274" r="6.5"/>
+    <circle cx="416" cy="296" r="6"/>
+    <circle cx="372" cy="298" r="5.5"/>
+    <circle cx="434" cy="256" r="5"/>
+    <circle cx="348" cy="242" r="5"/>
+    <circle cx="410" cy="342" r="5.5"/>
+  </g>
+  <!-- Rising steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.58">
+    <path d="M342,108 C328,82 356,62 342,36"/>
+    <path d="M402,94 C388,68 416,48 402,22"/>
+    <path d="M460,110 C446,84 474,64 460,38"/>
+  </g>
+</svg>

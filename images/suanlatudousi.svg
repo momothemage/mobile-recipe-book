@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <radialGradient id="bg-sltds" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDF9EC"/>
+      <stop offset="100%" stop-color="#ECE0BE"/>
+    </radialGradient>
+    <radialGradient id="plate-sltds" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F6F5F0"/>
+      <stop offset="100%" stop-color="#D7D5C8"/>
+    </radialGradient>
+    <filter id="sh-sltds" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#4A3B14" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg-sltds)"/>
+  <!-- Ceramic plate -->
+  <g filter="url(#sh-sltds)">
+    <circle cx="400" cy="285" r="208" fill="url(#plate-sltds)" stroke="#D5D0BC" stroke-width="5"/>
+    <circle cx="400" cy="285" r="176" fill="#FCFBF5"/>
+  </g>
+  <!-- Crisp mound of julienned pale-golden potato shreds -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Base layer -->
+    <g stroke="#E9C767" stroke-width="7.5">
+      <path d="M276,272 Q350,248 446,274"/>
+      <path d="M286,304 Q372,282 478,308"/>
+      <path d="M302,242 Q396,216 492,244"/>
+      <path d="M298,336 Q392,316 496,342"/>
+      <path d="M324,218 Q410,198 504,228"/>
+      <path d="M320,362 Q408,348 486,368"/>
+      <path d="M272,288 Q366,316 468,286"/>
+      <path d="M310,256 Q412,286 516,256"/>
+      <path d="M294,322 Q394,352 508,320"/>
+    </g>
+    <!-- Upper crisp layer -->
+    <g stroke="#F8DE88" stroke-width="6.5">
+      <path d="M292,262 Q374,236 472,262"/>
+      <path d="M282,296 Q386,268 498,296"/>
+      <path d="M312,228 Q402,208 494,234"/>
+      <path d="M306,330 Q402,306 502,334"/>
+      <path d="M332,354 Q414,334 484,358"/>
+      <path d="M318,280 Q406,258 510,282"/>
+      <path d="M336,246 Q418,224 504,248"/>
+      <path d="M300,312 Q398,288 492,314"/>
+      <path d="M342,270 Q416,298 488,268"/>
+      <path d="M326,342 Q404,368 478,340"/>
+    </g>
+    <!-- Bright glossy highlights -->
+    <g stroke="#FFF3BF" stroke-width="3.5" opacity="0.85">
+      <path d="M316,258 Q386,238 456,256"/>
+      <path d="M308,294 Q394,274 482,294"/>
+      <path d="M332,324 Q404,306 476,326"/>
+      <path d="M348,236 Q412,218 474,238"/>
+    </g>
+  </g>
+  <!-- Crisp green pepper shreds -->
+  <g fill="none" stroke="#3FA343" stroke-width="7.5" stroke-linecap="round">
+    <path d="M302,276 Q356,258 408,278"/>
+    <path d="M402,238 Q452,222 498,242"/>
+    <path d="M342,336 Q396,318 448,338"/>
+    <path d="M426,296 Q472,282 514,300"/>
+    <path d="M358,216 Q408,204 452,220"/>
+    <path d="M316,310 Q368,296 418,314"/>
+  </g>
+  <!-- Red dried chili segments -->
+  <g fill="#D62828" stroke="#9A1616" stroke-width="1.5">
+    <rect x="372" y="256" width="28" height="10" rx="5" transform="rotate(-18 386 261)"/>
+    <rect x="436" y="270" width="26" height="10" rx="5" transform="rotate(24 449 275)"/>
+    <rect x="336" y="302" width="26" height="10" rx="5" transform="rotate(14 349 307)"/>
+    <rect x="410" y="328" width="28" height="10" rx="5" transform="rotate(-22 424 333)"/>
+    <rect x="394" y="218" width="24" height="9" rx="4.5" transform="rotate(8 406 222)"/>
+  </g>
+  <!-- Chopped garlic bits -->
+  <g fill="#FFF5D6" stroke="#E0C57D" stroke-width="1">
+    <circle cx="364" cy="284" r="4.5"/>
+    <circle cx="424" cy="254" r="4"/>
+    <circle cx="394" cy="316" r="4.5"/>
+    <circle cx="458" cy="310" r="4"/>
+  </g>
+</svg>
